@@ -149,7 +149,7 @@ export const jobs: Job[] = [
       {
         img: maximesCustomColor,
         alt: "Maxime's — custom faux marble finish in deep red with gilded veining",
-        room: 'Custom color',
+        room: 'Custom colour',
         materials: 'Hand-painted faux marble in a deep red, veining built up coat over coat to a high gloss.',
       },
       {
@@ -167,16 +167,16 @@ export const jobs: Job[] = [
       },
       {
         img: maximesCorridorCameraCorner,
-        alt: "Maxime's — corridor with hand-painted horizontal stripe over paneled wainscoting",
+        alt: "Maxime's — corridor with hand-painted horizontal stripe over panelled wainscoting",
         room: 'Corridor corner',
         materials:
-          'Hand-painted horizontal stripe in navy, teal and cream, carried around the corner above paneled wainscoting.',
+          'Hand-painted horizontal stripe in navy, teal and cream, carried around the corner above panelled wainscoting.',
       },
       {
         img: maximesCorridorDoorway,
-        alt: "Maxime's — corridor view toward a doorway hung with vintage travel posters",
+        alt: "Maxime's — corridor view towards a doorway hung with vintage travel posters",
         room: 'Corridor doorway',
-        materials: 'The same striped corridor, looking toward a doorway framed in the original paneling.',
+        materials: 'The same striped corridor, looking towards a doorway framed in the original panelling.',
       },
     ],
   },
@@ -187,14 +187,14 @@ export const jobs: Job[] = [
     location: 'Greenwich St.',
     category: 'Restaurants',
     seoDescription:
-      'Gold leaf diamond gilding over troweled plaster in the private dining room at Friedmans, Greenwich St, by Conor Foy Plaster.',
+      'Gold leaf diamond gilding over trowelled plaster in the private dining room at Friedmans, Greenwich St, by Conor Foy Plaster.',
     photos: [
       {
         img: friedmansPdrWide,
-        alt: 'Friedmans — private dining room with gold leaf diamond pattern over troweled plaster',
+        alt: 'Friedmans — private dining room with gold leaf diamond pattern over trowelled plaster',
         room: 'Private dining room',
         materials:
-          'Gold leaf laid in a diamond field over troweled plaster, wrapping the banquette wall floor to ceiling.',
+          'Gold leaf laid in a diamond field over trowelled plaster, wrapping the banquette wall floor to ceiling.',
       },
       {
         img: friedmansPdrMirrorWall,
@@ -248,7 +248,7 @@ export const jobs: Job[] = [
     location: 'Tribeca',
     category: 'Residences',
     seoDescription:
-      'Hand-troweled lime plaster through a residence on Laight Street, bedroom, media wall and vaulted corridor by Conor Foy Plaster.',
+      'Hand-trowelled lime plaster through a residence on Laight Street, bedroom, media wall and vaulted corridor by Conor Foy Plaster.',
     photos: [
       {
         img: laightStHeadboardCeilingDetail,
@@ -278,13 +278,13 @@ export const jobs: Job[] = [
         img: laightStCorridorArchway,
         alt: 'Laight St Residence — barrel-vaulted plaster corridor between rooms',
         room: 'Corridor archway',
-        materials: 'Hand-troweled plaster carried through a barrel-vaulted passage between rooms.',
+        materials: 'Hand-trowelled plaster carried through a barrel-vaulted passage between rooms.',
       },
       {
         img: laightStCorridorDoors,
-        alt: 'Laight St Residence — plaster corridor leading toward the bedroom suite',
+        alt: 'Laight St Residence — plaster corridor leading towards the bedroom suite',
         room: 'Corridor doorway',
-        materials: 'The same vaulted plaster passage, continuing toward the bedroom suite.',
+        materials: 'The same vaulted plaster passage, continuing towards the bedroom suite.',
       },
     ],
   },
@@ -309,20 +309,20 @@ export const jobs: Job[] = [
         alt: 'Carversteak NYC — entry corridor in deep bronze plaster beneath twin art deco chandeliers',
         room: 'Entry corridor',
         materials:
-          'Hand-troweled plaster in a deep bronze tone through the entry corridor, framed by dark millwork and paired art deco chandeliers.',
+          'Hand-trowelled plaster in a deep bronze tone through the entry corridor, framed by dark millwork and paired art deco chandeliers.',
       },
       {
         img: carverGoldPlasterWall,
         alt: 'Carversteak NYC — dining room wall in warm gold venetian plaster between antiqued mirror windows',
         room: 'Dining room wall',
         materials:
-          'Hand-troweled venetian plaster in a warm gold, set within dark wood paneling between antiqued mirror windows.',
+          'Hand-trowelled venetian plaster in a warm gold, set within dark wood panelling between antiqued mirror windows.',
       },
       {
         img: carverEntryGlassDoors,
-        alt: 'Carversteak NYC — plaster-paneled entry vestibule leading to etched-glass doors at the host stand',
+        alt: 'Carversteak NYC — plaster-panelled entry vestibule leading to etched-glass doors at the host stand',
         room: 'Host stand',
-        materials: 'The plaster-paneled entry vestibule leading to the etched-glass doors at the host stand.',
+        materials: 'The plaster-panelled entry vestibule leading to the etched-glass doors at the host stand.',
       },
       {
         img: carverMirrorCornerDetail,
@@ -408,7 +408,7 @@ export const jobs: Job[] = [
     location: 'Tribeca',
     category: 'Restaurants',
     seoDescription:
-      "Faux-aged whitewashed brick and hand-troweled lime plaster at Forge, Marc Forgione's Tribeca restaurant, by Conor Foy Plaster.",
+      "Faux-aged whitewashed brick and hand-trowelled lime plaster at Forge, Marc Forgione's Tribeca restaurant, by Conor Foy Plaster.",
     photos: [
       {
         img: forgioneDiningBooth,
@@ -433,7 +433,7 @@ export const jobs: Job[] = [
         img: forgioneBackDiningWide,
         alt: 'Forge — back dining room with smooth lime plaster walls',
         room: 'Back dining room',
-        materials: 'Hand-troweled lime plaster in a warm greige tone through the back dining room, worked to a mottled, aged patina.',
+        materials: 'Hand-trowelled lime plaster in a warm greige tone through the back dining room, worked to a mottled, aged patina.',
       },
       {
         img: forgioneBackDiningWall,
@@ -470,19 +470,19 @@ export const jobs: Job[] = [
         alt: 'St. Regis Residences Rye — curved plaster stair enclosure beneath a crystal chandelier',
         room: 'Lobby stair enclosure',
         materials:
-          'Smooth troweled plaster over the sweeping curved stair enclosure, banded in a brushed bronze cap rail.',
+          'Smooth trowelled plaster over the sweeping curved stair enclosure, banded in a brushed bronze cap rail.',
       },
       {
         img: stRegisStairEnclosureDetail,
         alt: 'St. Regis Residences Rye — stair enclosure showing the plaster finish meeting the bronze rail',
         room: 'Stair enclosure detail',
-        materials: 'The same troweled plaster wrapping the enclosure’s curved profile beneath the bronze cap.',
+        materials: 'The same trowelled plaster wrapping the enclosure’s curved profile beneath the bronze cap.',
       },
       {
         img: stRegisStairTreadDetail,
         alt: 'St. Regis Residences Rye — plaster stairwell wall along the lobby stair',
         room: 'Stair treads',
-        materials: 'Warm grey troweled plaster carried down the curved stairwell wall, set with integrated step lighting.',
+        materials: 'Warm grey trowelled plaster carried down the curved stairwell wall, set with integrated step lighting.',
       },
       {
         img: stRegisSpiralStairUnderside,
@@ -517,15 +517,15 @@ export const jobs: Job[] = [
       },
       {
         img: dramaPlasterWallPoster,
-        alt: 'The Drama Book Shop — detail of the distressed plaster finish beside a framed theater poster',
+        alt: 'The Drama Book Shop — detail of the distressed plaster finish beside a framed theatre poster',
         room: 'Plaster wall detail',
         materials: 'Detail of the hand-worked plaster finish, layered and distressed to read as decades of wear.',
       },
       {
         img: dramaPosterGalleryWall,
-        alt: 'The Drama Book Shop — gallery wall of vintage theater posters over aged plaster',
+        alt: 'The Drama Book Shop — gallery wall of vintage theatre posters over aged plaster',
         room: 'Poster gallery wall',
-        materials: 'The same aged plaster finish continues along the gallery wall of vintage theater posters.',
+        materials: 'The same aged plaster finish continues along the gallery wall of vintage theatre posters.',
       },
       {
         img: dramaBookExplosionWide,
