@@ -8,11 +8,10 @@ export interface NavLink {
 /** Primary links shown in the header (the "Request a consultation" CTA is separate). */
 export const headerLinks: NavLink[] = [
   { label: 'Work', href: '/work' },
-  { label: 'Services', href: '/services' },
-  { label: 'Consulting', href: '/consulting' },
+  // Services, Consulting and Trade are hidden while they're reworked; their
+  // pages live on as src/pages/_*.astro, which Astro doesn't build.
   { label: 'JobsOxo', href: '/jobsoxo' },
   { label: 'About', href: '/about' },
-  { label: 'Trade', href: '/trade-partners' },
 ];
 
 export const headerCta: NavLink = { label: 'Request a consultation', href: '/contact' };
