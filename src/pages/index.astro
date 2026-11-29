@@ -43,11 +43,15 @@ const plateSlots = [
     alt: 'Powder room in polished plaster with a marble vanity and brass fittings' },
 ];
 
+// The "In the shop, on the wall" strip is hidden for now; flip to true to
+// bring it back (markup, lightbox and styles are all still here).
+const showStrip = false;
+
 // Only slots with a photo are shown, each with a larger render for the
 // double-click lightbox. The grid tracks the visible count (see --strip8-cols).
 const plateSlotsView = await Promise.all(
   plateSlots
-    .filter((slot) => slot.img)
+    .filter((slot) => showStrip && slot.img)
     .map(async (slot) => {
       const img = slot.img!;
       const full = await getImage({
@@ -147,6 +151,7 @@ const jobsoxoRows = [
       </figure>
     </div>
 
+    {showStrip && (
     <div class="strip8">
       <div class="strip8__head">
         <div class="strip8__kicker">In the shop, on the wall</div>
@@ -181,6 +186,7 @@ const jobsoxoRows = [
         ))}
       </div>
     </div>
+    )}
   </Section>
 
   {/* ── Selected work ────────────────────────────────────────────────── */}
@@ -377,10 +383,12 @@ const jobsoxoRows = [
   <FormSwap />
 
   {/* Double-click a strip photo to open it here at full size. */}
-  <dialog class="lightbox" id="stripLightbox" aria-label="Enlarged photo">
-    <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close">&times;</button>
-    <img class="lightbox__img" alt="" />
-  </dialog>
+  {showStrip && (
+    <dialog class="lightbox" id="stripLightbox" aria-label="Enlarged photo">
+      <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close">&times;</button>
+      <img class="lightbox__img" alt="" />
+    </dialog>
+  )}
 </BaseLayout>
 
 <style>
