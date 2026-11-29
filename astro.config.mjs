@@ -13,6 +13,15 @@ export default defineConfig({
   build: {
     format: 'directory',
   },
+  // Services, Consulting and Trade Partners are hidden while they're reworked
+  // (see src/pages/_*.astro). Temporary redirects, so drop these when the
+  // pages come back. Astro only emits the no-slash form; vercel.json covers
+  // the trailing-slash URLs (/services/ etc.) that the old sitemap listed.
+  redirects: {
+    '/services': { status: 302, destination: '/' },
+    '/consulting': { status: 302, destination: '/' },
+    '/trade-partners': { status: 302, destination: '/' },
+  },
   security: {
     // Astro's built-in check misfires behind Vercel's proxy (it 403s form
     // POSTs whose Origin *does* match the host). The /api endpoints run their
