@@ -1,5 +1,6 @@
 ---
 import { Image, getImage } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import Eyebrow from '../components/Eyebrow.astro';
@@ -22,11 +23,24 @@ import trowelDetailImg from '../assets/strip/trowel-detail.jpg';
 import finishedRoomImg from '../assets/strip/finished-room.jpg';
 import customColorsImg from '../assets/strip/custom-colors.jpg';
 import tadelaktImg from '../assets/strip/tadelakt-polished.jpg';
+import fauxMarbleCorniceImg from '../assets/strip/faux-marble-cornice.jpg';
+import terracottaCorniceImg from '../assets/strip/terracotta-cornice.jpg';
+import whitePolishedImg from '../assets/strip/white-polished-plaster.jpg';
+import goldVenetianImg from '../assets/strip/gold-venetian-corridor.jpg';
+import handPaintedTrimImg from '../assets/strip/hand-painted-trim.jpg';
+
+interface StripSlot {
+  label: string;
+  img?: ImageMetadata;
+  alt?: string;
+  /** object-position for the cropped thumbnail. */
+  position?: string;
+}
 
 // Home-page photo strip — eight subjects from the handoff, in order. A slot
 // renders only once its photograph is in; the two still awaiting art
 // ('Crew on site', 'Restoration') are held back rather than shown as labels.
-const plateSlots = [
+const plateSlots: StripSlot[] = [
   { label: 'Sample panel', img: samplePanelImg,
     alt: 'Hand-trowelled plaster sample panel, warm ochre' },
   { label: 'Custom colours', img: customColorsImg,
@@ -43,15 +57,39 @@ const plateSlots = [
     alt: 'Powder room in polished plaster with a marble vanity and brass fittings' },
 ];
 
-// The "In the shop, on the wall" strip is hidden for now; flip to true to
-// bring it back (markup, lightbox and styles are all still here).
-const showStrip = false;
+// Second series of finished walls, shown in the strip in place of the
+// "In the shop, on the wall" set above (kept for when it comes back).
+const wallSlots: StripSlot[] = [
+  { label: 'Faux marble', img: fauxMarbleCorniceImg,
+    alt: 'Red faux-marble cornice beneath an antiqued mirror ceiling, above a patterned wall fabric' },
+  { label: 'Curved cornice', img: terracottaCorniceImg,
+    alt: 'Terracotta walls and a curved plaster cornice, lit by a gilded leaf sconce' },
+  { label: 'Polished white', img: whitePolishedImg,
+    alt: 'Curved wall in white polished plaster with fine dark flecks, beside a busy dining room' },
+  { label: 'Gold Venetian', img: goldVenetianImg,
+    alt: 'Restroom corridor in burnished gold Venetian plaster under a black lacquered ceiling' },
+  { label: 'Hand-painted trim', img: handPaintedTrimImg,
+    alt: 'Window reveal hand-painted with dots, rings and leaf sprays over faux-grained wood' },
+];
+
+// Which series the strip shows. Swap in shopStrip to bring the old set back.
+const shopStrip = {
+  kicker: 'In the shop, on the wall',
+  note: 'Samples, mixing, crew and detail.',
+  slots: plateSlots,
+};
+const wallStrip = {
+  kicker: 'In the shop, on the wall',
+  note: '',
+  slots: wallSlots,
+};
+const strip = wallStrip;
 
 // Only slots with a photo are shown, each with a larger render for the
 // double-click lightbox. The grid tracks the visible count (see --strip8-cols).
 const plateSlotsView = await Promise.all(
-  plateSlots
-    .filter((slot) => showStrip && slot.img)
+  strip.slots
+    .filter((slot) => slot.img)
     .map(async (slot) => {
       const img = slot.img!;
       const full = await getImage({
@@ -151,11 +189,10 @@ const jobsoxoRows = [
       </figure>
     </div>
 
-    {showStrip && (
     <div class="strip8">
       <div class="strip8__head">
-        <div class="strip8__kicker">In the shop, on the wall</div>
-        <p class="strip8__note text-muted">Samples, mixing, crew and detail.</p>
+        <div class="strip8__kicker">{strip.kicker}</div>
+        {strip.note && <p class="strip8__note text-muted">{strip.note}</p>}
       </div>
       <div
         class="strip8__grid"
@@ -186,7 +223,6 @@ const jobsoxoRows = [
         ))}
       </div>
     </div>
-    )}
   </Section>
 
   {/* ── Selected work ────────────────────────────────────────────────── */}
@@ -383,12 +419,10 @@ const jobsoxoRows = [
   <FormSwap />
 
   {/* Double-click a strip photo to open it here at full size. */}
-  {showStrip && (
-    <dialog class="lightbox" id="stripLightbox" aria-label="Enlarged photo">
-      <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close">&times;</button>
-      <img class="lightbox__img" alt="" />
-    </dialog>
-  )}
+  <dialog class="lightbox" id="stripLightbox" aria-label="Enlarged photo">
+    <button type="button" class="lightbox__close" data-lightbox-close aria-label="Close">&times;</button>
+    <img class="lightbox__img" alt="" />
+  </dialog>
 </BaseLayout>
 
 <style>
