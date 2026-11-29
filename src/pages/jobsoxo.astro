@@ -3,6 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Section from '../components/Section.astro';
 import Eyebrow from '../components/Eyebrow.astro';
 import WaitlistForm from '../components/WaitlistForm.astro';
+import OnboardingChecklist from '../components/OnboardingChecklist.astro';
 import FormSwap from '../components/FormSwap.astro';
 
 const sidebar = ['Jobs', 'Estimates', 'Schedule', 'Invoices', 'Payroll', 'Reconcile'];
@@ -169,6 +170,11 @@ const why = [
         ))}
       </div>
     </div>
+  </Section>
+
+  {/* ── First-run checklist ─────────────────────────────────────────── */}
+  <Section id="onboarding" tone="none" border="top" width={1180}>
+    <OnboardingChecklist />
   </Section>
 
   {/* ── Waitlist ────────────────────────────────────────────────────── */}
