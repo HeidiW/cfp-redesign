@@ -184,6 +184,12 @@ const jobsoxoRows = [
           <a class="btn btn-primary hero__btn" href="#contact">Request a consultation</a>
           <a class="btn btn-secondary hero__btn" href="#work">See the work</a>
         </div>
+        <a class="hero__badge" href={NOVACOLOR_LISTING} target="_blank" rel="noopener noreferrer">
+          <span class="hero__badge-tile">
+            <Image class="hero__badge-logo" src={novacolorLogo} alt="" width={110} densities={[1, 2]} />
+          </span>
+          <span class="hero__badge-text">Recommended Novacolor applicator ↗</span>
+        </a>
       </div>
 
       <figure class="hero__figure">
@@ -536,6 +542,32 @@ const jobsoxoRows = [
   .hero__btn {
     font-size: 14px;
     padding: 12px 22px;
+  }
+
+  /* Short form of the Novacolor section further down, so the credential is
+     on the first screen. Same Evergreen tile as there. */
+  .hero__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 28px;
+    text-decoration: none;
+  }
+  .hero__badge-tile {
+    display: block;
+    background: var(--color-text);
+    padding: 8px 12px;
+  }
+  .hero__badge-logo {
+    display: block;
+    width: 110px;
+    height: auto;
+  }
+  .hero__badge-text {
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--color-accent-700);
   }
 
   /* The figure is a flex column stretched (by the grid) to the height of the
