@@ -12,8 +12,8 @@ export const audienceId = RESEND_AUDIENCE_ID;
  *
  * `from` sends on a dedicated subdomain of the site's domain
  * (mail.conorfoyplaster.com) so the website's automated mail keeps its own
- * sending reputation and DNS records, separate from the mailbox on
- * conorfoy.com. Verify `mail.conorfoyplaster.com` in Resend.
+ * sending reputation and DNS records, separate from the inboxes on
+ * conorfoyplaster.com itself. Verify `mail.conorfoyplaster.com` in Resend.
  * Replies go to the person who filled the form (`replyTo` on each send), not
  * to this address.
  *
@@ -22,7 +22,7 @@ export const audienceId = RESEND_AUDIENCE_ID;
 export const MAIL = {
   from: 'Conor Foy Plaster <send@mail.conorfoyplaster.com>',
   /** Contact / project inquiries. */
-  contactTo: 'info@conorfoy.com',
+  contactTo: 'info@conorfoyplaster.com',
   /** JobsOxo waitlist. */
   waitlistTo: 'hello@jobsoxo.com',
 } as const;
