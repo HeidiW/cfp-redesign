@@ -2,6 +2,16 @@
 import { defineConfig, envField } from 'astro/config';
 import vercel from '@astrojs/vercel';
 import sitemap from '@astrojs/sitemap';
+import { readdirSync, readFileSync } from 'node:fs';
+
+// Sourced Materials (the blog) stays out of the sitemap until it has a post;
+// its index is also noindex while empty. Drafts don't count: they never go live.
+const hasSourcedMaterials = readdirSync('./src/content/sourced-materials').some(
+  (file) =>
+    file.endsWith('.md') &&
+    !file.startsWith('_') &&
+    !/^draft:\s*true\s*$/m.test(readFileSync(`./src/content/sourced-materials/${file}`, 'utf8')),
+);
 
 // Marketing site for Conor Foy Plaster. The eight content pages are static;
 // the form endpoints under /api opt into on-demand rendering (see
@@ -9,7 +19,11 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://conorfoyplaster.com',
   adapter: vercel(),
-  integrations: [sitemap()],
+  integrations: [
+    sitemap({
+      filter: (page) => hasSourcedMaterials || !page.includes('/sourced-materials'),
+    }),
+  ],
   build: {
     format: 'directory',
   },
