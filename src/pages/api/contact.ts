@@ -43,7 +43,7 @@ export const POST: APIRoute = async ({ request }) => {
 
   if (!resend) {
     console.warn('[api/contact] RESEND_API_KEY not set — inquiry from', email, 'not sent');
-    const error = 'The form is not connected yet — please email info@conorfoy.com.';
+    const error = 'The form is not connected yet — please email info@conorfoyplaster.com.';
     return html ? htmlPage(error, 503) : json({ ok: false, error }, 503);
   }
 
@@ -74,7 +74,7 @@ export const POST: APIRoute = async ({ request }) => {
 
   if (error) {
     console.error('[api/contact] Resend error', error);
-    const message = 'Could not send just now — please try again or email info@conorfoy.com.';
+    const message = 'Could not send just now — please try again or email info@conorfoyplaster.com.';
     return html ? htmlPage(message, 502) : json({ ok: false, error: message }, 502);
   }
 
