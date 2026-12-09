@@ -1,0 +1,160 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Section from '../../components/Section.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import Plate from '../../components/Plate.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { getPosts, formatDate } from '../../lib/sourced-materials';
+
+const posts = await getPosts();
+---
+<BaseLayout
+  title="Sourced Materials — Conor Foy Plaster"
+  description="Sourced Materials: notes from Conor Foy Plaster on paint, plaster and the materials behind New York's finished rooms."
+  noindex={posts.length === 0}
+>
+  <Section border="none" pt={80} pb={56}>
+    <div class="sm-hero">
+      <Eyebrow track={0.2} mb={24}>Journal</Eyebrow>
+      <h1 class="sm-hero__title">Sourced Materials</h1>
+      <p class="sm-hero__lede">
+        Notes from the shop and the wall: the lime, pigment and leaf we work
+        with, how they behave, and the rooms they end up in.
+      </p>
+    </div>
+  </Section>
+
+  <Section border="top" pt={56} pb={96}>
+    {posts.length === 0 ? (
+      <div class="sm-empty">
+        <p class="sm-empty__title">The first pieces are on their way.</p>
+        <p class="sm-empty__note text-muted">
+          In the meantime, <a href="/work">see the work</a> or
+          <a href="/contact">tell us about your room</a>.
+        </p>
+      </div>
+    ) : (
+      <ol class="sm-list">
+        {posts.map((post) => (
+          <li class="sm-card">
+            <a class="sm-card__link" href={`/sourced-materials/${post.id}`}>
+              {post.data.cover && (
+                <Plate
+                  src={post.data.cover}
+                  alt=""
+                  height={240}
+                  sizes="(max-width: 720px) 100vw, (max-width: 1080px) 50vw, 400px"
+                />
+              )}
+              <time class="sm-card__date text-muted tnum" datetime={post.data.date.toISOString().slice(0, 10)}>
+                {formatDate(post.data.date)}
+              </time>
+              <h2 class="sm-card__title">{post.data.title}</h2>
+              <p class="sm-card__summary text-muted">{post.data.summary}</p>
+              {post.data.draft && <span class="sm-card__draft">Draft</span>}
+            </a>
+          </li>
+        ))}
+      </ol>
+    )}
+  </Section>
+
+  <CtaBand
+    tone="surface"
+    title="Have a material in mind?"
+    note="Send the room. We reply within one business day."
+    ctaLabel="Request a consultation"
+    ctaHref="/contact"
+  />
+</BaseLayout>
+
+<style>
+  .sm-hero {
+    max-width: 760px;
+  }
+  .sm-hero__title {
+    font-size: clamp(42px, 8vw, 88px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -0.025em;
+    margin: 0 0 28px;
+  }
+  .sm-hero__lede {
+    font-size: 16.5px;
+    line-height: 1.8;
+    margin: 0;
+    max-width: 52ch;
+  }
+
+  .sm-empty__title {
+    font-family: var(--font-heading);
+    font-size: clamp(24px, 3vw, 32px);
+    line-height: 1.2;
+    margin: 0 0 12px;
+  }
+  .sm-empty__note {
+    font-size: 15px;
+    margin: 0;
+  }
+
+  .sm-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 56px 40px;
+  }
+  .sm-card__link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+  }
+  .sm-card__link :global(.plate) {
+    margin-bottom: 20px;
+  }
+  .sm-card__date {
+    display: block;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .sm-card__title {
+    font-size: clamp(24px, 2.4vw, 30px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 0 0 12px;
+  }
+  .sm-card__link:hover .sm-card__title,
+  .sm-card__link:focus-visible .sm-card__title {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+  }
+  .sm-card__summary {
+    font-size: 15px;
+    line-height: 1.7;
+    margin: 0;
+  }
+  .sm-card__draft {
+    display: inline-block;
+    margin-top: 12px;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--color-accent);
+  }
+
+  @media (max-width: 1080px) {
+    .sm-list {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 720px) {
+    .sm-list {
+      grid-template-columns: 1fr;
+      gap: 44px;
+    }
+  }
+</style>

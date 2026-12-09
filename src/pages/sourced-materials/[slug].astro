@@ -1,0 +1,137 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Section from '../../components/Section.astro';
+import Eyebrow from '../../components/Eyebrow.astro';
+import Plate from '../../components/Plate.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { getPosts, formatDate, type Post } from '../../lib/sourced-materials';
+
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+interface Props {
+  post: Post;
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const { title, date, summary, cover, coverAlt } = post.data;
+---
+<BaseLayout
+  title={`${title} — Sourced Materials — Conor Foy Plaster`}
+  description={summary}
+  ogType="article"
+  ogImage={cover}
+>
+  <Section border="none" pt={80} pb={48} width={720}>
+    <a href="/sourced-materials" class="post-hero__back">← Sourced Materials</a>
+    <Eyebrow track={0.2} mb={20}>
+      <time datetime={date.toISOString().slice(0, 10)}>{formatDate(date)}</time>
+    </Eyebrow>
+    <h1 class="post-hero__title">{title}</h1>
+    <p class="post-hero__summary text-muted">{summary}</p>
+  </Section>
+
+  {cover && (
+    <Section border="none" pt={0} pb={56} width={1040}>
+      <Plate
+        src={cover}
+        alt={coverAlt ?? ''}
+        height={560}
+        sizes="(max-width: 1100px) 100vw, 1040px"
+        loading="eager"
+      />
+    </Section>
+  )}
+
+  <Section border="none" pt={0} pb={96} width={720}>
+    <div class="post-body">
+      <Content />
+    </div>
+  </Section>
+
+  <CtaBand
+    tone="surface"
+    title="Thinking about a finish like this?"
+    note="Send the room. We reply within one business day."
+    ctaLabel="Request a consultation"
+    ctaHref="/contact"
+  />
+</BaseLayout>
+
+<style>
+  .post-hero__back {
+    display: inline-block;
+    font-size: 13px;
+    color: var(--color-accent);
+    text-decoration: none;
+    margin-bottom: 32px;
+  }
+  .post-hero__back:hover,
+  .post-hero__back:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .post-hero__title {
+    font-size: clamp(36px, 6vw, 64px);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    margin: 0 0 20px;
+  }
+  .post-hero__summary {
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  /* Markdown output carries no scope attribute, hence :global() under the
+     page-owned wrapper. */
+  .post-body {
+    font-size: 16.5px;
+    line-height: 1.85;
+  }
+  .post-body :global(p),
+  .post-body :global(ul),
+  .post-body :global(ol) {
+    margin: 0 0 1.2em;
+  }
+  .post-body :global(h2) {
+    font-size: clamp(26px, 3vw, 34px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin: 2em 0 0.6em;
+  }
+  .post-body :global(h3) {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 1.6em 0 0.5em;
+  }
+  .post-body :global(a) {
+    color: var(--color-accent);
+    text-underline-offset: 3px;
+  }
+  .post-body :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 2em 0;
+  }
+  .post-body :global(blockquote) {
+    margin: 2em 0;
+    padding-left: 24px;
+    border-left: 1px solid var(--color-divider);
+    font-size: 20px;
+    line-height: 1.6;
+    font-style: italic;
+  }
+  .post-body :global(hr) {
+    border: 0;
+    border-top: 1px solid var(--color-divider);
+    margin: 2.5em 0;
+  }
+</style>

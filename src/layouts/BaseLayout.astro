@@ -5,6 +5,7 @@ import Analytics from '@vercel/analytics/astro';
 import ConsentAnalytics from '../components/ConsentAnalytics.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import type { ImageMetadata } from 'astro';
 import type { NavLink } from '../data/nav';
 import defaultOgSource from '../assets/work/home-hero-gold-leaf-lime.png';
 
@@ -19,12 +20,27 @@ interface Props {
   pageTone?: 'default' | 'neutral';
   /** Open Graph type. Defaults to "website"; individual pages rarely need to override this. */
   ogType?: string;
+  /** Link-preview image; defaults to the home page hero. */
+  ogImage?: ImageMetadata;
+  /** Keep the page out of search results (e.g. an index with nothing on it yet). */
+  noindex?: boolean;
 }
-const { title, description, footerLegal, headerCta, pageTone = 'default', ogType = 'website' } = Astro.props;
+const {
+  title,
+  description,
+  footerLegal,
+  headerCta,
+  pageTone = 'default',
+  ogType = 'website',
+  ogImage,
+  noindex = false,
+} = Astro.props;
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
-const defaultOgImage = await getImage({ src: defaultOgSource, width: 1200, height: 630, format: 'jpg' });
-const ogImageURL = new URL(defaultOgImage.src, Astro.site);
+const ogImageFor = async (src: ImageMetadata) =>
+  new URL((await getImage({ src, width: 1200, height: 630, format: 'jpg' })).src, Astro.site);
+const defaultOgImageURL = await ogImageFor(defaultOgSource);
+const ogImageURL = ogImage ? await ogImageFor(ogImage) : defaultOgImageURL;
 
 const businessLd = {
   '@context': 'https://schema.org',
@@ -33,7 +49,7 @@ const businessLd = {
   description:
     'Hand-trowelled Venetian plaster, Japanese plaster, tadelakt and gold leaf for restaurants, hotels and homes across New York. Decorative plaster and restoration since 2002.',
   url: Astro.site?.toString(),
-  image: ogImageURL.toString(),
+  image: defaultOgImageURL.toString(),
   email: 'info@conorfoyplaster.com',
   telephone: '+13474523548',
   areaServed: {
@@ -57,6 +73,7 @@ const businessLd = {
     <link rel="preload" href="/fonts/lora-400-latin.woff2" as="font" type="font/woff2" crossorigin />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
+    {noindex && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={canonicalURL} />
     <meta name="generator" content={Astro.generator} />
 
