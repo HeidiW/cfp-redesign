@@ -29,15 +29,15 @@ const posts = await getPosts();
       <div class="sm-empty">
         <p class="sm-empty__title">The first pieces are on their way.</p>
         <p class="sm-empty__note text-muted">
-          In the meantime, <a href="/work">see the work</a> or
-          <a href="/contact">tell us about your room</a>.
+          In the meantime, <a href="/work/">see the work</a> or
+          <a href="/contact/">tell us about your room</a>.
         </p>
       </div>
     ) : (
       <ol class="sm-list">
         {posts.map((post) => (
           <li class="sm-card">
-            <a class="sm-card__link" href={`/sourced-materials/${post.id}`}>
+            <a class="sm-card__link" href={`/sourced-materials/${post.id}/`}>
               {post.data.cover && (
                 <Plate
                   src={post.data.cover}
@@ -64,7 +64,7 @@ const posts = await getPosts();
     title="Have a material in mind?"
     note="Send the room. We reply within one business day."
     ctaLabel="Request a consultation"
-    ctaHref="/contact"
+    ctaHref="/contact/"
   />
 </BaseLayout>
 

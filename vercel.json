@@ -2,7 +2,7 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
-      "source": "/(services|consulting|trade-partners)/",
+      "source": "/(services|consulting|trade-partners)/?",
       "destination": "/",
       "permanent": false
     }
