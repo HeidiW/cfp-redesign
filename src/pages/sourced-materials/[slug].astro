@@ -27,7 +27,7 @@ const { title, date, summary, cover, coverAlt } = post.data;
   ogImage={cover}
 >
   <Section border="none" pt={80} pb={48} width={720}>
-    <a href="/sourced-materials" class="post-hero__back">← Sourced Materials</a>
+    <a href="/sourced-materials/" class="post-hero__back">← Sourced Materials</a>
     <Eyebrow track={0.2} mb={20}>
       <time datetime={date.toISOString().slice(0, 10)}>{formatDate(date)}</time>
     </Eyebrow>
@@ -58,7 +58,7 @@ const { title, date, summary, cover, coverAlt } = post.data;
     title="Thinking about a finish like this?"
     note="Send the room. We reply within one business day."
     ctaLabel="Request a consultation"
-    ctaHref="/contact"
+    ctaHref="/contact/"
   />
 </BaseLayout>
 

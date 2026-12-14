@@ -21,7 +21,7 @@ const { job } = Astro.props;
 ---
 <BaseLayout title={`${job.name} — Conor Foy Plaster`} description={job.seoDescription}>
   <Section border="none" pt={80} pb={48} class="project-hero">
-    <a href="/work" class="project-hero__back">← All work</a>
+    <a href="/work/" class="project-hero__back">← All work</a>
     <Eyebrow track={0.2} mb={24}>{job.category ?? 'Portfolio'}</Eyebrow>
     <h1 class="project-hero__title">{job.name}</h1>
     <div class="project-hero__meta text-muted tnum">
@@ -44,7 +44,7 @@ const { job } = Astro.props;
     title="Drawing something now?"
     note="Send the room. We reply within one business day."
     ctaLabel="Request a consultation"
-    ctaHref="/contact"
+    ctaHref="/contact/"
   />
 </BaseLayout>
 
