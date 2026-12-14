@@ -33,7 +33,7 @@ export default defineConfig({
   },
   // Services, Consulting and Trade Partners are hidden while they're reworked
   // (see src/pages/_*.astro). Their temporary redirects to the home page live
-  // in vercel.json, which matches both /services and /services/ in one hop;
+  // in vercel.json, which covers both /services and /services/ in one hop;
   // drop them when the pages come back.
   security: {
     // Astro's built-in check misfires behind Vercel's proxy (it 403s form
