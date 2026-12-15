@@ -176,7 +176,8 @@ const jobsoxoRows = [
           <span>Since 2002</span>
         </div>
 
-        <h1 class="hero__title">Venetian &amp; decorative plaster in New York</h1>
+        {/* Non-breaking spaces keep each phrase whole, so lines only break between them. */}
+        <h1 class="hero__title">Venetian&nbsp;plaster &amp;&nbsp;decorative&nbsp;finishes in&nbsp;New&nbsp;York</h1>
         <p class="hero__tagline">Rooms that hold light.</p>
 
         <p class="hero__lede">
@@ -497,9 +498,10 @@ const jobsoxoRows = [
     background: var(--color-accent);
   }
 
+  /* Sized so "& decorative finishes" holds to one line beside the photo
+     and on a 360px phone. */
   .hero__title {
-    max-width: 16ch;
-    font-size: clamp(40px, 7vw, 84px);
+    font-size: clamp(34px, 5.4vw, 76px);
     line-height: 1;
     letter-spacing: -0.028em;
     text-wrap: balance;
