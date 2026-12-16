@@ -9,20 +9,27 @@ import { categories, jobs } from '../data/jobs';
 ---
 <BaseLayout
   title="Work — Conor Foy Plaster"
-  description="Twenty-three years of decorative plaster for restaurants, hotels and private residences across New York — the rooms, not the renderings."
+  description="Twenty-three years of decorative paint and plaster for restaurants, hotels, residences, offices and private clubs across New York, Long Island, Connecticut and New England."
 >
   {/* ── Portfolio intro ─────────────────────────────────────────────── */}
   <Section border="none" pt={80} pb={48} class="work-hero">
     <div class="work-hero__row">
       <div>
         <Eyebrow track={0.2} mb={24}>Portfolio</Eyebrow>
-        <h1 class="work-hero__title">Twenty-three years of interiors.</h1>
+        <h1 class="work-hero__title">Twenty-three years…</h1>
       </div>
-      <p class="work-hero__lede">
-        Restaurants, hotels and private residences across New York. Most of this
-        work was drawn by an architect, bid by a general contractor and finished
-        by our own crew — the names below are the rooms, not the renderings.
-      </p>
+      <div class="work-hero__lede">
+        <p>
+          Completing restaurants, hotels, private residences, office spaces and
+          private clubs throughout New York, Long Island, Connecticut, New England
+          and beyond.
+        </p>
+        <p>
+          Working with designers, GCs and architects through consultancy, pricing,
+          samples, surface prep and all forms of architectural and decorative paint
+          and plaster.
+        </p>
+      </div>
     </div>
 
     <div class="work-hero__tags" id="work-filters">
@@ -79,6 +86,12 @@ import { categories, jobs } from '../data/jobs';
     line-height: 1.85;
     text-align: justify;
     margin: 0 0 8px;
+  }
+  .work-hero__lede p {
+    margin: 0;
+  }
+  .work-hero__lede p + p {
+    margin-top: 1em;
   }
   .work-hero__tags {
     display: flex;
