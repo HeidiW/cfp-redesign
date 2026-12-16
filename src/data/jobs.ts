@@ -30,7 +30,6 @@ import laightStMediaWallDetail from '../assets/work/laight-st-residence/bedroom-
 import laightStCorridorArchway from '../assets/work/laight-st-residence/corridor-archway.jpg';
 import laightStCorridorDoors from '../assets/work/laight-st-residence/corridor-doors.jpg';
 import carverImg from '../assets/work/carver-steak/dining-room-walls.jpg';
-import carverChandelierCorridor from '../assets/work/carver-steak/chandelier-corridor.jpg';
 import carverGoldPlasterWall from '../assets/work/carver-steak/gold-plaster-wall.jpg';
 import carverEntryGlassDoors from '../assets/work/carver-steak/entry-glass-doors.jpg';
 import carverMirrorCornerDetail from '../assets/work/carver-steak/mirror-corner-detail.jpg';
@@ -344,13 +343,6 @@ export const jobs: Job[] = [
         alt: 'Carversteak NYC — textured plaster upper wall beneath a beadboard ceiling, above a dark rail and a smooth clear-coated lower wall with flowering branches',
         room: 'Dining room',
         materials: 'Textured plaster — upper wall. Sprayed clear coat — lower wall.',
-      },
-      {
-        img: carverChandelierCorridor,
-        alt: 'Carversteak NYC — entry corridor in deep bronze plaster beneath twin art deco chandeliers',
-        room: 'Entry corridor',
-        materials:
-          'Hand-trowelled plaster in a deep bronze tone through the entry corridor, framed by dark millwork and paired art deco chandeliers.',
       },
       {
         img: carverGoldPlasterWall,
