@@ -10,6 +10,11 @@
       "source": "/(services|consulting|trade-partners)/",
       "destination": "/",
       "permanent": false
+    },
+    {
+      "source": "/work/w-13th-st-residence/:path*",
+      "destination": "/work/apartment-central-park-west/",
+      "permanent": true
     }
   ]
 }
