@@ -341,7 +341,7 @@ export const jobs: Job[] = [
     photos: [
       {
         img: carverImg,
-        alt: 'Carversteak NYC — textured plaster upper wall above a dark rail, with a sprayed clear coat on the lower wall',
+        alt: 'Carversteak NYC — textured plaster upper wall beneath a beadboard ceiling, above a dark rail and a smooth clear-coated lower wall with flowering branches',
         room: 'Dining room',
         materials: 'Textured plaster — upper wall. Sprayed clear coat — lower wall.',
       },
