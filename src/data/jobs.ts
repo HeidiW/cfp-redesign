@@ -224,17 +224,17 @@ export const jobs: Job[] = [
   },
   {
     slug: 'w-13th-st-residence',
-    name: 'W 13th St Residence',
+    name: 'Apartment Central Park West',
     hidden: true,
     year: '2026',
-    location: 'West 13th Street',
+    location: 'Upper West Side',
     category: 'Residences',
     seoDescription:
-      'Polished plaster carried wall to wall in a bedroom on West 13th Street, by Conor Foy Plaster.',
+      'Polished plaster carried wall to wall in a bedroom in an apartment on Central Park West, by Conor Foy Plaster.',
     photos: [
       {
         img: w13thImg,
-        alt: 'W 13th St Residence — polished plaster bedroom wall',
+        alt: 'Apartment Central Park West — polished plaster bedroom wall',
         room: 'Bedroom',
         materials:
           'Polished plaster carried wall to wall in a single warm tone, burnished to a faint sheen.',
