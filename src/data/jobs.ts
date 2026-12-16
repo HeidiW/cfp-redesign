@@ -122,7 +122,7 @@ export const jobs: Job[] = [
     location: 'Midtown',
     category: 'Private clubs',
     seoDescription:
-      "Gold leaf crown molding, antiqued mirror ceilings and Bloomsbury-style pilasters at Maxime's, Midtown, decorative plaster by Conor Foy Plaster.",
+      "Hand-painted faux marble trim, Bloomsbury-inspired designs over strié, striping and tortoiseshell at Maxime's, Midtown, by Conor Foy Plaster.",
     photos: [
       {
         img: maximesImg,
