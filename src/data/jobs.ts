@@ -98,7 +98,7 @@ export const jobs: Job[] = [
     location: 'Williamsburg, Brooklyn',
     category: 'Hotels',
     seoDescription:
-      'Venetian plaster and hand-painted murals through the public rooms and stair at Moxy Hotel Williamsburg, decorative plaster by Conor Foy Plaster.',
+      'Microcement in the lobby, bar, restaurant and rooftop event space at Moxy Hotel Williamsburg, plus a metallic silver elevator vestibule, by Conor Foy Plaster.',
     photos: [
       {
         img: moxyPublicRoomsStair,
