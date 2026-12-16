@@ -12,7 +12,12 @@
       "permanent": false
     },
     {
-      "source": "/work/w-13th-st-residence/:path*",
+      "source": "/work/w-13th-st-residence",
+      "destination": "/work/apartment-central-park-west/",
+      "permanent": true
+    },
+    {
+      "source": "/work/w-13th-st-residence/",
       "destination": "/work/apartment-central-park-west/",
       "permanent": true
     }
