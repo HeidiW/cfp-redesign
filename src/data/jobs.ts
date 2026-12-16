@@ -16,7 +16,13 @@ import friedmansPdrMirrorWall from '../assets/work/friedmans/pdr-mirror-wall.jpg
 import friedmansPdrCeiling from '../assets/work/friedmans/pdr-ceiling.jpg';
 import friedmansGildingDetail1 from '../assets/work/friedmans/gilding-detail-01.jpg';
 import friedmansGildingDetail2 from '../assets/work/friedmans/gilding-detail-02.jpg';
-import w13thImg from '../assets/work/w-13th-st-residence.jpg';
+import cpwBedroom from '../assets/work/apartment-central-park-west/bedroom.jpg';
+import cpwSuedeDetail from '../assets/work/apartment-central-park-west/suede-finish-detail.jpg';
+import cpwStairHall from '../assets/work/apartment-central-park-west/stair-hall.jpg';
+import cpwStairHallArch from '../assets/work/apartment-central-park-west/stair-hall-arch.jpg';
+import cpwStencilUnderStair from '../assets/work/apartment-central-park-west/stencil-under-stair.jpg';
+import cpwStencilDetail from '../assets/work/apartment-central-park-west/stencil-detail.jpg';
+import cpwStairHallDuringWorks from '../assets/work/apartment-central-park-west/stair-hall-during-works.jpg';
 import laightStHeadboardCeilingDetail from '../assets/work/laight-st-residence/headboard-ceiling-beam-detail.jpg';
 import laightStBedroomArtworkWall from '../assets/work/laight-st-residence/bedroom-eye-artwork-wall.jpg';
 import laightStMediaWallWide from '../assets/work/laight-st-residence/bedroom-media-wall-wide.jpg';
@@ -223,21 +229,56 @@ export const jobs: Job[] = [
     ],
   },
   {
-    slug: 'w-13th-st-residence',
+    slug: 'apartment-central-park-west',
     name: 'Apartment Central Park West',
     hidden: true,
     year: '2026',
     location: 'Upper West Side',
     category: 'Residences',
     seoDescription:
-      'A low luster suede finish carried wall to wall in a bedroom in an apartment on Central Park West, by Conor Foy Plaster.',
+      'A low luster suede finish in the bedroom and a raised stencilled pattern through the stair hall of an apartment on Central Park West, by Conor Foy Plaster.',
     photos: [
       {
-        img: w13thImg,
+        img: cpwBedroom,
         alt: 'Apartment Central Park West — low luster suede finish bedroom wall',
         room: 'Bedroom',
-        materials:
-          'A low luster suede finish carried wall to wall in a single warm tone.',
+        materials: 'A low luster suede finish carried wall to wall in a single warm tone.',
+      },
+      {
+        img: cpwSuedeDetail,
+        alt: 'Apartment Central Park West — close-up of the low luster suede finish',
+        room: 'Bedroom detail',
+        materials: 'Close in, the suede finish shows its fine grain and soft, shifting tone.',
+      },
+      {
+        img: cpwStairHall,
+        alt: 'Apartment Central Park West — stair hall with a raised stencilled pattern over a gold ground, around a black arched doorway',
+        room: 'Stair hall',
+        materials: 'A raised stencilled pattern laid over a warm gold ground, wrapping the walls beneath the stair.',
+      },
+      {
+        img: cpwStairHallArch,
+        alt: 'Apartment Central Park West — stencilled stair hall walls on either side of an arched doorway',
+        room: 'Stair hall archway',
+        materials: 'The pattern runs unbroken around the corner and up to the stair soffit.',
+      },
+      {
+        img: cpwStencilUnderStair,
+        alt: 'Apartment Central Park West — ochre stencilled pattern on the wall beneath the staircase',
+        room: 'Under the stair',
+        materials: 'The stencil going on beneath the stair, tone on tone in ochre.',
+      },
+      {
+        img: cpwStencilDetail,
+        alt: 'Apartment Central Park West — close-up of a raised stencilled leaf and scroll pattern',
+        room: 'Stencil detail',
+        materials: 'Detail of the raised leaf-and-scroll stencil.',
+      },
+      {
+        img: cpwStairHallDuringWorks,
+        alt: 'Apartment Central Park West — stair hall during the works, with a new doorway opened in the stencilled wall',
+        room: 'During the works',
+        materials: 'The stair hall mid-project, with a new doorway cut through the wall.',
       },
     ],
   },
