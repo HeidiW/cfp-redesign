@@ -103,23 +103,14 @@ export const jobs: Job[] = [
       {
         img: moxyPublicRoomsStair,
         alt: 'Moxy Hotel Williamsburg — plaster columns and curved soffit',
-        room: 'Public rooms & stair',
-        materials:
-          'Venetian plaster through the public rooms, with hand-painted murals carried up the stair.',
       },
       {
         img: moxyGalleryCorridor,
         alt: 'Moxy Hotel Williamsburg — plaster gallery corridor with arched openings and banquette seating',
-        room: 'Gallery corridor',
-        materials:
-          'Venetian plaster in a warm grey, worked to a soft, cloud-like patina through the arched openings.',
       },
       {
         img: moxyPublicRoomsWide,
         alt: 'Moxy Hotel Williamsburg — wide view of the curved plaster soffit above the dining room',
-        room: 'Dining room soffit',
-        materials:
-          'The same curved plaster soffit seen from the dining room below, banded in cast reveals and dressed with trailing greenery.',
       },
     ],
   },
@@ -136,55 +127,34 @@ export const jobs: Job[] = [
       {
         img: maximesImg,
         alt: "Maxime's — restored Art Nouveau dining room with gold leaf and plaster",
-        room: 'Dining room',
-        materials:
-          'Hand-painted faux marble crown molding in gold leaf, veining drawn by hand coat over coat.',
       },
       {
         img: maximesMirroredCeiling,
         alt: "Maxime's — antiqued mirror ceiling panels with gilded rosettes",
-        room: 'Dining room ceiling',
-        materials:
-          'Antiqued mirror set in a diamond grid with gilded rosettes at the joints, reflecting the room below.',
       },
       {
         img: maximesCrownFloralDetail,
         alt: "Maxime's — detail of gold leaf crown molding with hand-painted floral border",
-        room: 'Crown molding detail',
-        materials:
-          'Detail of the faux marble crown in gold leaf, paired with a hand-painted floral trim along the ceiling.',
       },
       {
         img: maximesCustomColor,
         alt: "Maxime's — custom faux marble finish in deep red with gilded veining",
-        room: 'Custom colour',
-        materials: 'Hand-painted faux marble in a deep red, veining built up coat over coat to a high gloss.',
       },
       {
         img: maximesPilasterDetail,
         alt: "Maxime's — hand-painted leaf and ring motif over a faux wood-grain pilaster",
-        room: 'Pilaster detail',
-        materials:
-          'Leaf and ring motif hand-painted over a faux wood-grain ground, one of a repeating set in the Bloomsbury style.',
       },
       {
         img: maximesWindowFrameDetail,
         alt: "Maxime's — hand-painted trim wrapping a window frame",
-        room: 'Window frame detail',
-        materials: 'The same painted trim carried around a window frame, over a faux wood-grain ground.',
       },
       {
         img: maximesCorridorCameraCorner,
         alt: "Maxime's — corridor with hand-painted horizontal stripe over panelled wainscoting",
-        room: 'Corridor corner',
-        materials:
-          'Hand-painted horizontal stripe in navy, teal and cream, carried around the corner above panelled wainscoting.',
       },
       {
         img: maximesCorridorDoorway,
         alt: "Maxime's — corridor view towards a doorway hung with vintage travel posters",
-        room: 'Corridor doorway',
-        materials: 'The same striped corridor, looking towards a doorway framed in the original panelling.',
       },
     ],
   },
@@ -200,33 +170,22 @@ export const jobs: Job[] = [
       {
         img: friedmansPdrWide,
         alt: 'Friedmans — private dining room with gold leaf diamond pattern over trowelled plaster',
-        room: 'Private dining room',
-        materials:
-          'Gold leaf laid in a diamond field over trowelled plaster, wrapping the banquette wall floor to ceiling.',
       },
       {
         img: friedmansPdrMirrorWall,
         alt: 'Friedmans — private dining room mirror wall with gold leaf diamond pattern',
-        room: 'Mirror wall',
-        materials: 'The same gold-leaf diamond pattern framing three mirrors above the banquette.',
       },
       {
         img: friedmansPdrCeiling,
         alt: 'Friedmans — private dining room ceiling medallion with gold leaf diamond walls',
-        room: 'Ceiling medallion',
-        materials: 'Gold-leaf diamonds continue around the oval ceiling medallion.',
       },
       {
         img: friedmansGildingDetail1,
         alt: 'Friedmans — detail of gold leaf diamond pattern applied over plaster',
-        room: 'Gilding detail',
-        materials: 'Gold leaf applied diamond by diamond over the plastered wall, shown here mid-application.',
       },
       {
         img: friedmansGildingDetail2,
         alt: 'Friedmans — detail of gold leaf diamond pattern turning a corner',
-        room: 'Gilding corner detail',
-        materials: 'Each diamond built up in overlapping leaf, catching light differently as it wraps the corner.',
       },
     ],
   },
@@ -243,44 +202,30 @@ export const jobs: Job[] = [
       {
         img: cpwBedroom,
         alt: 'Apartment Central Park West — low luster suede finish bedroom wall',
-        room: 'Bedroom',
-        materials: 'A low luster suede finish carried wall to wall in a single warm tone.',
       },
       {
         img: cpwSuedeDetail,
         alt: 'Apartment Central Park West — close-up of the low luster suede finish',
-        room: 'Bedroom detail',
-        materials: 'Close in, the suede finish shows its fine grain and soft, shifting tone.',
       },
       {
         img: cpwStairHall,
         alt: 'Apartment Central Park West — stair hall with a raised stencilled pattern over a gold ground, around a black arched doorway',
-        room: 'Stair hall',
-        materials: 'A raised stencilled pattern laid over a warm gold ground, wrapping the walls beneath the stair.',
       },
       {
         img: cpwStairHallArch,
         alt: 'Apartment Central Park West — stencilled stair hall walls on either side of an arched doorway',
-        room: 'Stair hall archway',
-        materials: 'The pattern runs unbroken around the corner and up to the stair soffit.',
       },
       {
         img: cpwStencilUnderStair,
         alt: 'Apartment Central Park West — ochre stencilled pattern on the wall beneath the staircase',
-        room: 'Under the stair',
-        materials: 'The stencil going on beneath the stair, tone on tone in ochre.',
       },
       {
         img: cpwStencilDetail,
         alt: 'Apartment Central Park West — close-up of a raised stencilled leaf and scroll pattern',
-        room: 'Stencil detail',
-        materials: 'Detail of the raised leaf-and-scroll stencil.',
       },
       {
         img: cpwStairHallDuringWorks,
         alt: 'Apartment Central Park West — stair hall during the works, with a new doorway opened in the stencilled wall',
-        room: 'During the works',
-        materials: 'The stair hall mid-project, with a new doorway cut through the wall.',
       },
     ],
   },
@@ -368,47 +313,30 @@ export const jobs: Job[] = [
       {
         img: horatioBedroom1,
         alt: 'Horatio St. Apartment — bedroom with warm lime-plaster walls and ceiling',
-        room: 'Bedroom',
-        materials: 'Smooth lime plaster carried wall to ceiling in a warm sand tone.',
       },
       {
         img: horatioBedroom2,
         alt: 'Horatio St. Apartment — primary bedroom with lime-plaster walls and skyline view',
-        room: 'Primary bedroom',
-        materials: 'The same warm lime plaster, with built-in cabinetry below the skyline view.',
       },
       {
         img: horatioKitchenRange,
         alt: 'Horatio St. Apartment — kitchen range wall with gold polished-plaster backsplash',
-        room: 'Kitchen range wall',
-        materials:
-          'Polished plaster backsplash in a burnished gold tone, set within an arched niche behind the range.',
       },
       {
         img: horatioKitchenSink,
         alt: 'Horatio St. Apartment — kitchen sink wall with gold polished-plaster backsplash',
-        room: 'Kitchen sink wall',
-        materials:
-          'The same gold polished plaster continues behind the sink, paired with green marble counters.',
       },
       {
         img: horatioBathShower,
         alt: 'Horatio St. Apartment — primary bathroom shower with grey venetian plaster and marble',
-        room: 'Primary bathroom shower',
-        materials:
-          'Fine venetian plaster in warm grey on the walls and ceiling, framing a book-matched marble shower.',
       },
       {
         img: horatioBathVanityWide,
         alt: 'Horatio St. Apartment — primary bathroom, shower and vanity wall',
-        room: 'Primary bathroom, shower and vanity',
-        materials: 'Grey venetian plaster surrounds the marble-clad shower and vanity wall.',
       },
       {
         img: horatioBathVanity,
         alt: 'Horatio St. Apartment — primary bathroom vanity and mirror niche',
-        room: 'Primary bathroom vanity',
-        materials: 'Venetian plaster meets a marble vanity top beneath a backlit mirror niche.',
       },
     ],
   },
@@ -425,45 +353,30 @@ export const jobs: Job[] = [
       {
         img: forgioneDiningBooth,
         alt: 'Forge — dining room booth with faux-aged whitewashed brick finish',
-        room: 'Dining room booth',
-        materials:
-          'A faux-aged brick finish, hand-painted and distressed to read as whitewashed century-old brick, above reclaimed wood wainscoting.',
       },
       {
         img: forgioneDiningDoorway,
         alt: 'Forge — dining room doorway with faux-aged whitewashed brick finish',
-        room: 'Dining room doorway',
-        materials: 'The same faux-aged brick finish carried around the doorway.',
       },
       {
         img: forgioneDiningBrickDetail,
         alt: 'Forge — detail of the faux-aged whitewashed brick finish',
-        room: 'Brick finish detail',
-        materials: 'Detail of the hand-worked brick finish, layered whitewash over red and grey undertones.',
       },
       {
         img: forgioneBackDiningWide,
         alt: 'Forge — back dining room with smooth lime plaster walls',
-        room: 'Back dining room',
-        materials: 'Hand-trowelled lime plaster in a warm greige tone through the back dining room, worked to a mottled, aged patina.',
       },
       {
         img: forgioneBackDiningWall,
         alt: 'Forge — back dining room lime plaster wall above wood wainscoting',
-        room: 'Back dining room wall',
-        materials: 'The same lime plaster above reclaimed wood wainscoting, sconce-lit along the wall.',
       },
       {
         img: forgioneBackDiningSconces,
         alt: 'Forge — back dining room lime plaster wall beneath a beamed ceiling',
-        room: 'Back dining room ceiling',
-        materials: 'Lime plaster and wood wainscoting continue beneath the black beamed ceiling.',
       },
       {
         img: forgionePlasterDetail,
         alt: 'Forge — detail of the aged patina lime plaster finish',
-        room: 'Plaster detail',
-        materials: 'Detail of the aged patina finish, light and dark limewash layered for a weathered, centuries-old look.',
       },
     ],
   },
@@ -480,34 +393,22 @@ export const jobs: Job[] = [
       {
         img: stRegisStairEnclosureWide,
         alt: 'St. Regis Residences Rye — curved plaster stair enclosure beneath a crystal chandelier',
-        room: 'Lobby stair enclosure',
-        materials:
-          'Smooth trowelled plaster over the sweeping curved stair enclosure, banded in a brushed bronze cap rail.',
       },
       {
         img: stRegisStairEnclosureDetail,
         alt: 'St. Regis Residences Rye — stair enclosure showing the plaster finish meeting the bronze rail',
-        room: 'Stair enclosure detail',
-        materials: 'The same trowelled plaster wrapping the enclosure’s curved profile beneath the bronze cap.',
       },
       {
         img: stRegisStairTreadDetail,
         alt: 'St. Regis Residences Rye — plaster stairwell wall along the lobby stair',
-        room: 'Stair treads',
-        materials: 'Warm grey trowelled plaster carried down the curved stairwell wall, set with integrated step lighting.',
       },
       {
         img: stRegisSpiralStairUnderside,
         alt: 'St. Regis Residences Rye — underside of the sculptural spiral stair in dark plaster',
-        room: 'Spiral stair underside',
-        materials:
-          'A dark, hand-textured plaster finish on the stair’s sculptural underside, edged in brushed bronze.',
       },
       {
         img: stRegisSideTableDetail,
         alt: 'St. Regis Residences Rye — detail of a hand-textured plaster tabletop finish',
-        room: 'Side table detail',
-        materials: 'Hand-textured plaster tabletop finish in a dark tone, set within a brushed bronze ring.',
       },
     ],
   },
@@ -523,34 +424,22 @@ export const jobs: Job[] = [
       {
         img: dramaBookExplosionWall,
         alt: 'The Drama Book Shop — sculptural installation of books and torn pages on an aged plaster wall',
-        room: 'Book sculpture wall',
-        materials:
-          'Hand-aged lime plaster in a soft travertine tone, backing a sculptural installation of books and torn pages.',
       },
       {
         img: dramaPlasterWallPoster,
         alt: 'The Drama Book Shop — detail of the distressed plaster finish beside a framed theatre poster',
-        room: 'Plaster wall detail',
-        materials: 'Detail of the hand-worked plaster finish, layered and distressed to read as decades of wear.',
       },
       {
         img: dramaPosterGalleryWall,
         alt: 'The Drama Book Shop — gallery wall of vintage theatre posters over aged plaster',
-        room: 'Poster gallery wall',
-        materials: 'The same aged plaster finish continues along the gallery wall of vintage theatre posters.',
       },
       {
         img: dramaBookExplosionWide,
         alt: 'The Drama Book Shop — wide view of the book sculpture spanning the double-height plaster wall',
-        room: 'Book sculpture, wide view',
-        materials:
-          'The book sculpture in full, spanning the double-height plaster wall above the shop floor below.',
       },
       {
         img: dramaBookSpiralDetail,
         alt: 'The Drama Book Shop — detail of the cascading book installation beside the original pressed-tin cornice',
-        room: 'Book spiral detail',
-        materials: 'Detail of the cascading book installation, set against the original pressed-tin cornice.',
       },
     ],
   },
