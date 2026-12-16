@@ -296,38 +296,26 @@ export const jobs: Job[] = [
       {
         img: laightStHeadboardCeilingDetail,
         alt: 'Laight St Residence — detail of the lime-plaster beam meeting the reclaimed wood headboard wall',
-        room: 'Primary bedroom',
-        materials: 'Detail of the plaster beam where it meets the reclaimed wood accent wall.',
       },
       {
         img: laightStBedroomArtworkWall,
         alt: 'Laight St Residence — bedroom wall in smooth lime plaster behind the bed',
-        room: 'Bedroom artwork wall',
-        materials: 'Smooth lime plaster carried up behind the bed in a warm greige tone.',
       },
       {
         img: laightStMediaWallWide,
         alt: 'Laight St Residence — bedroom media wall in lime plaster',
-        room: 'Bedroom media wall',
-        materials: 'The same lime plaster continues along the media wall, banded by a beam finished to match.',
       },
       {
         img: laightStMediaWallDetail,
         alt: 'Laight St Residence — detail of the bedroom media wall in lime plaster',
-        room: 'Bedroom media wall detail',
-        materials: 'Detail of the plaster media wall, finished smooth beneath the beam.',
       },
       {
         img: laightStCorridorArchway,
         alt: 'Laight St Residence — barrel-vaulted plaster corridor between rooms',
-        room: 'Corridor archway',
-        materials: 'Hand-trowelled plaster carried through a barrel-vaulted passage between rooms.',
       },
       {
         img: laightStCorridorDoors,
         alt: 'Laight St Residence — plaster corridor leading towards the bedroom suite',
-        room: 'Corridor doorway',
-        materials: 'The same vaulted plaster passage, continuing towards the bedroom suite.',
       },
     ],
   },
