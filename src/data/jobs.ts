@@ -30,7 +30,6 @@ import laightStMediaWallDetail from '../assets/work/laight-st-residence/bedroom-
 import laightStCorridorArchway from '../assets/work/laight-st-residence/corridor-archway.jpg';
 import laightStCorridorDoors from '../assets/work/laight-st-residence/corridor-doors.jpg';
 import carverImg from '../assets/work/carver-steak/dining-room-walls.jpg';
-import carverChandelierCorridor from '../assets/work/carver-steak/chandelier-corridor.jpg';
 import carverGoldPlasterWall from '../assets/work/carver-steak/gold-plaster-wall.jpg';
 import carverEntryGlassDoors from '../assets/work/carver-steak/entry-glass-doors.jpg';
 import carverMirrorCornerDetail from '../assets/work/carver-steak/mirror-corner-detail.jpg';
@@ -68,8 +67,9 @@ import dramaBookSpiralDetail from '../assets/work/drama-book-shop/book-spiral-de
 export interface Photo {
   img: ImageMetadata;
   alt: string;
-  room: string;
-  materials: string;
+  /** Caption lines; leave both out for a photo shown without a caption. */
+  room?: string;
+  materials?: string;
 }
 
 export interface Job {
@@ -83,6 +83,8 @@ export interface Job {
   category?: string;
   /** One-sentence, unique summary used as the detail page's meta description. */
   seoDescription: string;
+  /** Short line shown under the detail page's headline. */
+  intro?: string;
   photos: Photo[];
 }
 
@@ -337,51 +339,32 @@ export const jobs: Job[] = [
     location: 'Midtown',
     category: 'Restaurants',
     seoDescription:
-      'Textured plaster, gold venetian plaster and a sprayed clear coat through the dining room and entry at Carversteak NYC, Midtown, by Conor Foy Plaster.',
+      'Textured plaster on the upper walls and a sprayed clear coat on the lower walls at Carversteak NYC, Midtown, by Conor Foy Plaster.',
+    intro: 'Textured plaster — upper wall. Sprayed clear coat — lower wall.',
     photos: [
       {
         img: carverImg,
         alt: 'Carversteak NYC — textured plaster upper wall beneath a beadboard ceiling, above a dark rail and a smooth clear-coated lower wall with flowering branches',
-        room: 'Dining room',
-        materials: 'Textured plaster — upper wall. Sprayed clear coat — lower wall.',
-      },
-      {
-        img: carverChandelierCorridor,
-        alt: 'Carversteak NYC — entry corridor in deep bronze plaster beneath twin art deco chandeliers',
-        room: 'Entry corridor',
-        materials:
-          'Hand-trowelled plaster in a deep bronze tone through the entry corridor, framed by dark millwork and paired art deco chandeliers.',
       },
       {
         img: carverGoldPlasterWall,
-        alt: 'Carversteak NYC — dining room wall in warm gold venetian plaster between antiqued mirror windows',
-        room: 'Dining room wall',
-        materials:
-          'Hand-trowelled venetian plaster in a warm gold, set within dark wood panelling between antiqued mirror windows.',
+        alt: 'Carversteak NYC — dining room wall in warm gold plaster between antiqued mirror windows',
       },
       {
         img: carverEntryGlassDoors,
         alt: 'Carversteak NYC — plaster-panelled entry vestibule leading to etched-glass doors at the host stand',
-        room: 'Host stand',
-        materials: 'The plaster-panelled entry vestibule leading to the etched-glass doors at the host stand.',
       },
       {
         img: carverMirrorCornerDetail,
-        alt: 'Carversteak NYC — antiqued mirror panels framed in gold venetian plaster',
-        room: 'Mirror detail',
-        materials: 'Antiqued mirror panels framed in the same gold plaster, reflecting the dining room beyond.',
+        alt: 'Carversteak NYC — antiqued mirror panels framed in gold plaster',
       },
       {
         img: carverPlasterColumnCorner,
-        alt: 'Carversteak NYC — detail of venetian plaster wrapping a column corner in mustard gold',
-        room: 'Plaster column detail',
-        materials: 'Detail of the venetian plaster wrapping a column corner, deepened to a rich mustard gold.',
+        alt: 'Carversteak NYC — detail of plaster wrapping a column corner in mustard gold',
       },
       {
         img: carverBeadboardCeilingCorner,
         alt: 'Carversteak NYC — plaster wall meeting a beadboard ceiling corner',
-        room: 'Ceiling & wall corner',
-        materials: 'Plaster wall meeting the beadboard ceiling, worked to a soft travertine texture.',
       },
     ],
   },

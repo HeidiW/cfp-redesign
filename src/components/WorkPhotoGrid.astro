@@ -17,10 +17,12 @@ const { photos } = Astro.props;
         height={380}
         sizes="(max-width: 720px) calc(100vw - 40px), (max-width: 1080px) calc(50vw - 40px), 380px"
       />
-      <figcaption class="job__cap">
-        <div class="job__cap-room">{photo.room}</div>
-        <p class="job__cap-materials text-muted">{photo.materials}</p>
-      </figcaption>
+      {(photo.room || photo.materials) && (
+        <figcaption class="job__cap">
+          {photo.room && <div class="job__cap-room">{photo.room}</div>}
+          {photo.materials && <p class="job__cap-materials text-muted">{photo.materials}</p>}
+        </figcaption>
+      )}
     </figure>
   ))}
 </div>
