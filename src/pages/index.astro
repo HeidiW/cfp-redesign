@@ -29,6 +29,8 @@ import whitePolishedImg from '../assets/strip/white-polished-plaster.jpg';
 import goldVenetianImg from '../assets/strip/gold-venetian-corridor.jpg';
 import handPaintedTrimImg from '../assets/strip/hand-painted-trim.jpg';
 import framedPanelImg from '../assets/strip/framed-plaster-panel.jpg';
+import surfMuralImg from '../assets/strip/surf-mural.jpg';
+import roseBathroomImg from '../assets/strip/rose-bathroom.jpg';
 import novacolorLogo from '../assets/brands/novacolor-logo.webp';
 
 interface StripSlot {
@@ -66,14 +68,18 @@ const wallSlots: StripSlot[] = [
     alt: 'Red faux-marble cornice beneath an antiqued mirror ceiling, above a patterned wall fabric' },
   { label: 'Run in place plaster, curved walls, coves and crown', img: terracottaCorniceImg,
     alt: 'Terracotta walls and a curved plaster cornice, lit by a gilded leaf sconce' },
-  { label: 'Polished white', img: whitePolishedImg,
+  { label: 'Polished Venetian', img: whitePolishedImg,
     alt: 'Curved wall in white polished plaster with fine dark flecks, beside a busy dining room' },
-  { label: 'Gold Venetian', img: goldVenetianImg,
+  { label: 'Gold walls', img: goldVenetianImg,
     alt: 'Restroom corridor in burnished gold Venetian plaster under a black lacquered ceiling' },
-  { label: 'Hand-painted trim', img: handPaintedTrimImg,
+  { label: 'Decorative painting: stencils and free-hand', img: handPaintedTrimImg,
     alt: 'Window reveal hand-painted with dots, rings and leaf sprays over faux-grained wood' },
-  { label: 'Framed plaster', img: framedPanelImg,
+  { label: 'Murals', img: surfMuralImg, position: '55% center',
+    alt: 'Sunset surf mural behind timber slats, above a tufted banquette in a restaurant' },
+  { label: 'Marmorino', img: framedPanelImg,
     alt: 'Pale polished plaster panels framed in black-stained timber, above a leather banquette' },
+  { label: 'Tadelakt and microcement', img: roseBathroomImg, position: '35% center',
+    alt: 'Bathroom in rose tadelakt with brass fittings, a marble vanity and globe sconces' },
 ];
 
 // Which series the strip shows. Swap in shopStrip to bring the old set back.
