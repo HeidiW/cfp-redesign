@@ -29,7 +29,7 @@ import laightStMediaWallWide from '../assets/work/laight-st-residence/bedroom-me
 import laightStMediaWallDetail from '../assets/work/laight-st-residence/bedroom-media-wall-detail.jpg';
 import laightStCorridorArchway from '../assets/work/laight-st-residence/corridor-archway.jpg';
 import laightStCorridorDoors from '../assets/work/laight-st-residence/corridor-doors.jpg';
-import carverImg from '../assets/work/carver-steak/coffered-ceiling.jpg';
+import carverImg from '../assets/work/carver-steak/dining-room-walls.jpg';
 import carverChandelierCorridor from '../assets/work/carver-steak/chandelier-corridor.jpg';
 import carverGoldPlasterWall from '../assets/work/carver-steak/gold-plaster-wall.jpg';
 import carverEntryGlassDoors from '../assets/work/carver-steak/entry-glass-doors.jpg';
@@ -337,12 +337,12 @@ export const jobs: Job[] = [
     location: 'Midtown',
     category: 'Restaurants',
     seoDescription:
-      'Polished plaster coffered ceilings and gold venetian plaster walls at Carversteak NYC, Midtown, by Conor Foy Plaster.',
+      'Textured plaster, gold venetian plaster and a sprayed clear coat through the dining room and entry at Carversteak NYC, Midtown, by Conor Foy Plaster.',
     photos: [
       {
         img: carverImg,
         alt: 'Carversteak NYC — textured plaster upper wall above a dark rail, with a sprayed clear coat on the lower wall',
-        room: 'Dining room ceiling',
+        room: 'Dining room',
         materials: 'Textured plaster — upper wall. Sprayed clear coat — lower wall.',
       },
       {
