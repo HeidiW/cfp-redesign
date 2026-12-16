@@ -230,14 +230,14 @@ export const jobs: Job[] = [
     location: 'Upper West Side',
     category: 'Residences',
     seoDescription:
-      'Polished plaster carried wall to wall in a bedroom in an apartment on Central Park West, by Conor Foy Plaster.',
+      'A low luster suede finish carried wall to wall in a bedroom in an apartment on Central Park West, by Conor Foy Plaster.',
     photos: [
       {
         img: w13thImg,
-        alt: 'Apartment Central Park West — polished plaster bedroom wall',
+        alt: 'Apartment Central Park West — low luster suede finish bedroom wall',
         room: 'Bedroom',
         materials:
-          'Polished plaster carried wall to wall in a single warm tone, burnished to a faint sheen.',
+          'A low luster suede finish carried wall to wall in a single warm tone.',
       },
     ],
   },
