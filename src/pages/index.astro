@@ -152,6 +152,8 @@ const listedClients = [
   'Howard Hughes, Pier 17',
 ];
 
+// The Consulting section is hidden for now; flip this to bring it back.
+const showConsulting = false;
 const consultingCards = [
   { kicker: 'Architects & designers', title: 'Specification & sampling',
     body: 'Material selection, on-site samples in real light, and spec language your GC can bid against.' },
@@ -400,26 +402,28 @@ const jobsoxoRows = [
   </Section>
 
   {/* ── Consulting ───────────────────────────────────────────────────── */}
-  <Section id="consulting" border="none">
-    <div class="consulting">
-      <div class="consulting__head">
-        <Eyebrow>Consulting</Eyebrow>
-        <h2 class="consulting__title">Hire the judgment, not just the crew.</h2>
-        <p class="consulting__note text-muted">
-          Three ways people bring us in before a trowel touches a wall.
-        </p>
+  {showConsulting && (
+    <Section id="consulting" border="none">
+      <div class="consulting">
+        <div class="consulting__head">
+          <Eyebrow>Consulting</Eyebrow>
+          <h2 class="consulting__title">Hire the judgment, not just the crew.</h2>
+          <p class="consulting__note text-muted">
+            Three ways people bring us in before a trowel touches a wall.
+          </p>
+        </div>
+        <div class="consulting__grid">
+          {consultingCards.map((card) => (
+            <div class="card">
+              <div class="card-kicker">{card.kicker}</div>
+              <div class="card-title">{card.title}</div>
+              <p class="card-body">{card.body}</p>
+            </div>
+          ))}
+        </div>
       </div>
-      <div class="consulting__grid">
-        {consultingCards.map((card) => (
-          <div class="card">
-            <div class="card-kicker">{card.kicker}</div>
-            <div class="card-title">{card.title}</div>
-            <p class="card-body">{card.body}</p>
-          </div>
-        ))}
-      </div>
-    </div>
-  </Section>
+    </Section>
+  )}
 
   {/* ── JobsOxo teaser ───────────────────────────────────────────────── */}
   <Section id="jobsoxo" pt={80} pb={80}>
