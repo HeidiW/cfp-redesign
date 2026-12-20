@@ -67,6 +67,14 @@ import horatioPinkBathWorks from '../assets/work/horatio-st-apartment/pink-bath-
 import horatioTileMeshPrep from '../assets/work/horatio-st-apartment/tile-mesh-prep.jpg';
 import nobuEntranceSoffitExit from '../assets/work/nobu-57th-street/entrance-soffit-exit.jpg';
 import nobuEntranceSoffit from '../assets/work/nobu-57th-street/entrance-soffit.jpg';
+import pier17LobbyRestroomWall from '../assets/work/pier-17/lobby-restroom-wall.jpg';
+import pier17LobbyWallDetail from '../assets/work/pier-17/lobby-wall-detail.jpg';
+import pier17StairLandingMosaic from '../assets/work/pier-17/stair-landing-mosaic.jpg';
+import pier17DuringWorksCorner from '../assets/work/pier-17/during-works-corner.jpg';
+import pier17DuringWorksTrowel from '../assets/work/pier-17/during-works-trowel.jpg';
+import pier17StairwayWall from '../assets/work/pier-17/stairway-wall.jpg';
+import pier17CorridorToMosaic from '../assets/work/pier-17/corridor-to-mosaic.jpg';
+import pier17GoldGlove from '../assets/work/pier-17/gold-glove.jpg';
 
 import forgioneDiningBooth from '../assets/work/forgione/dining-room-booth.jpg';
 import forgioneDiningDoorway from '../assets/work/forgione/dining-room-doorway.jpg';
@@ -547,6 +555,50 @@ export const jobs: Job[] = [
       {
         img: stRegisSideTableDetail,
         alt: 'St. Regis Residences Rye — detail of a hand-textured plaster tabletop finish',
+      },
+    ],
+  },
+  {
+    slug: 'pier-17',
+    name: 'Pier 17',
+    year: '2020',
+    location: 'South Street Seaport',
+    category: 'Restaurants',
+    seoDescription:
+      'A gold stairway, lobby and landing in Dune Gold with a clear coat at Pier 17, South Street Seaport, by Conor Foy Plaster.',
+    intro: 'Gold stairway, lobby and landing. Dune Gold and clear coat.',
+    photos: [
+      {
+        img: pier17LobbyRestroomWall,
+        alt: 'Pier 17 — lobby walls in Dune Gold with clear coat, beside a black-framed door',
+      },
+      {
+        img: pier17LobbyWallDetail,
+        alt: 'Pier 17 — close view of the Dune Gold wall with clear coat in the lobby',
+      },
+      {
+        img: pier17StairLandingMosaic,
+        alt: 'Pier 17 — stair landing in Dune Gold beside a glass mosaic of a face',
+      },
+      {
+        img: pier17DuringWorksCorner,
+        alt: 'Pier 17 — Dune Gold going on in the lobby corner during works',
+      },
+      {
+        img: pier17DuringWorksTrowel,
+        alt: 'Pier 17 — trowelling Dune Gold on the lobby wall during works',
+      },
+      {
+        img: pier17StairwayWall,
+        alt: 'Pier 17 — gold stairway wall in Dune Gold above a black handrail',
+      },
+      {
+        img: pier17CorridorToMosaic,
+        alt: 'Pier 17 — gold corridor under a lacquered ceiling, leading to the mosaic',
+      },
+      {
+        img: pier17GoldGlove,
+        alt: 'Pier 17 — a gold-covered work glove held up against the finished Dune Gold wall',
       },
     ],
   },
