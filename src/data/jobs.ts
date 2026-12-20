@@ -26,6 +26,12 @@ import friedmansPdrMirrorWall from '../assets/work/friedmans/pdr-mirror-wall.jpg
 import friedmansPdrCeiling from '../assets/work/friedmans/pdr-ceiling.jpg';
 import friedmansGildingDetail1 from '../assets/work/friedmans/gilding-detail-01.jpg';
 import friedmansGildingDetail2 from '../assets/work/friedmans/gilding-detail-02.jpg';
+import friedmansBarArch from '../assets/work/friedmans/bar-arch.jpg';
+import friedmansBarArchSide from '../assets/work/friedmans/bar-arch-side.jpg';
+import friedmansBarArchAngle from '../assets/work/friedmans/bar-arch-angle.jpg';
+import friedmansBarArchFront from '../assets/work/friedmans/bar-arch-front.jpg';
+import friedmansBarWide from '../assets/work/friedmans/bar-wide.jpg';
+import friedmansPlasterRoom from '../assets/work/friedmans/plaster-room.jpg';
 import cpwBedroom from '../assets/work/apartment-central-park-west/bedroom.jpg';
 import cpwSuedeDetail from '../assets/work/apartment-central-park-west/suede-finish-detail.jpg';
 import cpwStairHall from '../assets/work/apartment-central-park-west/stair-hall.jpg';
@@ -214,12 +220,13 @@ export const jobs: Job[] = [
     year: '2024',
     location: 'Greenwich St.',
     category: 'Restaurants',
+    intro: 'Bar arch over mirror: gold leaf on Archi+ concrete, tinted. Gold leaf diamond design applied over wallpaper in situ.',
     seoDescription:
-      'Gold leaf diamond gilding over trowelled plaster in the private dining room at Friedmans, Greenwich St, by Conor Foy Plaster.',
+      'Gold leaf applied in situ to existing wallpaper in the private dining room, and Archi+ with gold leaf at the bar, at Friedmans, by Conor Foy Plaster.',
     photos: [
       {
         img: friedmansPdrWide,
-        alt: 'Friedmans — private dining room with gold leaf diamond pattern over trowelled plaster',
+        alt: 'Friedmans — private dining room with a gold leaf diamond design on the wallpaper',
       },
       {
         img: friedmansPdrMirrorWall,
@@ -231,11 +238,35 @@ export const jobs: Job[] = [
       },
       {
         img: friedmansGildingDetail1,
-        alt: 'Friedmans — detail of gold leaf diamond pattern applied over plaster',
+        alt: 'Friedmans — detail of the gold leaf diamond design applied to the wallpaper',
       },
       {
         img: friedmansGildingDetail2,
         alt: 'Friedmans — detail of gold leaf diamond pattern turning a corner',
+      },
+      {
+        img: friedmansBarArch,
+        alt: 'Friedmans — Archi+ with gold leaf around the arched antique mirror above the bar',
+      },
+      {
+        img: friedmansBarArchSide,
+        alt: 'Friedmans — side view of the Archi+ and gold leaf arch and walnut shelving behind the bar',
+      },
+      {
+        img: friedmansBarArchAngle,
+        alt: 'Friedmans — Archi+ and gold leaf wall and arch above the marble bar top',
+      },
+      {
+        img: friedmansBarArchFront,
+        alt: 'Friedmans — the Archi+ and gold leaf arch seen straight on above the back bar',
+      },
+      {
+        img: friedmansBarWide,
+        alt: 'Friedmans — wide view of the bar with its Archi+ and gold leaf wall and arched mirror',
+      },
+      {
+        img: friedmansPlasterRoom,
+        alt: 'Friedmans — room finished in warm-toned plaster above a timber floor',
       },
     ],
   },
