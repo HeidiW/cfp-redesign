@@ -65,6 +65,8 @@ import horatioBathVanity from '../assets/work/horatio-st-apartment/primary-bath-
 import horatioPinkBath from '../assets/work/horatio-st-apartment/pink-bath.jpg';
 import horatioPinkBathWorks from '../assets/work/horatio-st-apartment/pink-bath-during-works.jpg';
 import horatioTileMeshPrep from '../assets/work/horatio-st-apartment/tile-mesh-prep.jpg';
+import nobuEntranceSoffitExit from '../assets/work/nobu-57th-street/entrance-soffit-exit.jpg';
+import nobuEntranceSoffit from '../assets/work/nobu-57th-street/entrance-soffit.jpg';
 
 import forgioneDiningBooth from '../assets/work/forgione/dining-room-booth.jpg';
 import forgioneDiningDoorway from '../assets/work/forgione/dining-room-doorway.jpg';
@@ -493,6 +495,26 @@ export const jobs: Job[] = [
       {
         img: forgionePlasterDetail,
         alt: 'Forge — detail of the aged patina lime plaster finish',
+      },
+    ],
+  },
+  {
+    slug: 'nobu-57th-street',
+    name: 'Nobu',
+    year: '2026',
+    location: '57th Street',
+    category: 'Restaurants',
+    seoDescription:
+      'Polished charcoal marmorino with tinted wax on the entrance soffit at Nobu, 57th Street, Midtown, by Conor Foy Plaster.',
+    intro: 'Polished charcoal marmorino with tinted wax.',
+    photos: [
+      {
+        img: nobuEntranceSoffit,
+        alt: 'Nobu 57th Street — entrance soffit in polished charcoal marmorino with tinted wax, framed in bronze',
+      },
+      {
+        img: nobuEntranceSoffitExit,
+        alt: 'Nobu 57th Street — charcoal marmorino soffit above the entrance, looking out to 57th Street',
       },
     ],
   },
