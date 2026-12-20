@@ -31,7 +31,6 @@ import friedmansBarArchSide from '../assets/work/friedmans/bar-arch-side.jpg';
 import friedmansBarArchAngle from '../assets/work/friedmans/bar-arch-angle.jpg';
 import friedmansBarArchFront from '../assets/work/friedmans/bar-arch-front.jpg';
 import friedmansBarWide from '../assets/work/friedmans/bar-wide.jpg';
-import friedmansPlasterRoom from '../assets/work/friedmans/plaster-room.jpg';
 import cpwBedroom from '../assets/work/apartment-central-park-west/bedroom.jpg';
 import cpwSuedeDetail from '../assets/work/apartment-central-park-west/suede-finish-detail.jpg';
 import cpwStairHall from '../assets/work/apartment-central-park-west/stair-hall.jpg';
@@ -263,10 +262,6 @@ export const jobs: Job[] = [
       {
         img: friedmansBarWide,
         alt: 'Friedmans — wide view of the bar with its Archi+ and gold leaf wall and arched mirror',
-      },
-      {
-        img: friedmansPlasterRoom,
-        alt: 'Friedmans — room finished in warm-toned plaster above a timber floor',
       },
     ],
   },
