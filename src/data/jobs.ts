@@ -319,7 +319,7 @@ export const jobs: Job[] = [
     category: 'Residences',
     intro: 'Marmorino and wax finish. Coves run in place for smooth transition.',
     seoDescription:
-      'Hand-trowelled lime plaster through a residence on Laight Street, bedroom, media wall and vaulted corridor by Conor Foy Plaster.',
+      'Marmorino and wax finish through a residence on Laight Street, Tribeca, with coves run in place for a smooth transition into the ceiling, by Conor Foy Plaster.',
     photos: [
       {
         img: laightStHeadboardCeilingDetail,
