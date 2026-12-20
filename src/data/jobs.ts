@@ -75,6 +75,12 @@ import pier17DuringWorksTrowel from '../assets/work/pier-17/during-works-trowel.
 import pier17StairwayWall from '../assets/work/pier-17/stairway-wall.jpg';
 import pier17CorridorToMosaic from '../assets/work/pier-17/corridor-to-mosaic.jpg';
 import pier17GoldGlove from '../assets/work/pier-17/gold-glove.jpg';
+import danielDiningRoomBar from '../assets/work/daniel/dining-room-bar.jpg';
+import danielVideoCeilingPoster from '../assets/work/daniel/video-ceiling-poster.jpg';
+import danielVideoArchesPoster from '../assets/work/daniel/video-arches-poster.jpg';
+import danielVideoEntrancePoster from '../assets/work/daniel/video-entrance-poster.jpg';
+import danielColumnArch from '../assets/work/daniel/column-arch.jpg';
+import danielArchDetail from '../assets/work/daniel/arch-detail.jpg';
 
 import forgioneDiningBooth from '../assets/work/forgione/dining-room-booth.jpg';
 import forgioneDiningDoorway from '../assets/work/forgione/dining-room-doorway.jpg';
@@ -555,6 +561,45 @@ export const jobs: Job[] = [
       {
         img: stRegisSideTableDetail,
         alt: 'St. Regis Residences Rye — detail of a hand-textured plaster tabletop finish',
+      },
+    ],
+  },
+  {
+    slug: 'daniel',
+    name: 'Daniel',
+    year: '2022',
+    location: '65th Street',
+    category: 'Restaurants',
+    seoDescription:
+      'Polished marmorino on the walls, columns and arches of the dining room at Daniel, East 65th Street, by Conor Foy Plaster.',
+    intro: 'Polished marmorino.',
+    photos: [
+      {
+        img: danielDiningRoomBar,
+        alt: 'Daniel — dining room with polished marmorino walls and arches under a painted coffered ceiling, looking to the bar',
+      },
+      {
+        img: danielVideoCeilingPoster,
+        video: '/video/daniel-3306.mp4',
+        alt: 'Daniel — video of the polished marmorino walls beneath the coffered ceiling',
+      },
+      {
+        img: danielVideoArchesPoster,
+        video: '/video/daniel-3307.mp4',
+        alt: 'Daniel — video along the arched windows and polished marmorino walls of the dining room',
+      },
+      {
+        img: danielVideoEntrancePoster,
+        video: '/video/daniel-3308.mp4',
+        alt: 'Daniel — video of the dining room looking towards the entrance stair',
+      },
+      {
+        img: danielColumnArch,
+        alt: 'Daniel — polished marmorino column and arch below the coffered ceiling',
+      },
+      {
+        img: danielArchDetail,
+        alt: 'Daniel — close view of a polished marmorino arch meeting the ceiling cornice',
       },
     ],
   },
