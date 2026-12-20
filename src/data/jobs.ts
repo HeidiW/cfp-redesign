@@ -62,6 +62,9 @@ import horatioKitchenSink from '../assets/work/horatio-st-apartment/kitchen-sink
 import horatioBathShower from '../assets/work/horatio-st-apartment/primary-bath-shower.jpg';
 import horatioBathVanityWide from '../assets/work/horatio-st-apartment/primary-bath-vanity-wide.jpg';
 import horatioBathVanity from '../assets/work/horatio-st-apartment/primary-bath-vanity.jpg';
+import horatioPinkBath from '../assets/work/horatio-st-apartment/pink-bath.jpg';
+import horatioPinkBathWorks from '../assets/work/horatio-st-apartment/pink-bath-during-works.jpg';
+import horatioTileMeshPrep from '../assets/work/horatio-st-apartment/tile-mesh-prep.jpg';
 
 import forgioneDiningBooth from '../assets/work/forgione/dining-room-booth.jpg';
 import forgioneDiningDoorway from '../assets/work/forgione/dining-room-doorway.jpg';
@@ -407,6 +410,7 @@ export const jobs: Job[] = [
     year: '2026',
     location: 'West Village',
     category: 'Residences',
+    intro: 'Marmorino, Dune Gold, Archi+ and tadelakt over existing tile.',
     seoDescription:
       'Warm lime plaster and a gold polished-plaster kitchen backsplash in a West Village apartment, by Conor Foy Plaster.',
     photos: [
@@ -437,6 +441,18 @@ export const jobs: Job[] = [
       {
         img: horatioBathVanity,
         alt: 'Horatio St. Apartment — primary bathroom vanity and mirror niche',
+      },
+      {
+        img: horatioPinkBath,
+        alt: 'Horatio St. Apartment — bathroom in rose tadelakt over the existing tile, with brass fittings and a fluted vanity',
+      },
+      {
+        img: horatioPinkBathWorks,
+        alt: 'Horatio St. Apartment — the bathroom during works, tadelakt going on over the existing tile',
+      },
+      {
+        img: horatioTileMeshPrep,
+        alt: 'Horatio St. Apartment — mesh laid over the existing tile, ready for plaster',
       },
     ],
   },
