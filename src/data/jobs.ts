@@ -3,6 +3,16 @@ import type { ImageMetadata } from 'astro';
 import moxyPublicRoomsStair from '../assets/work/moxy-hotel-williamsburg/public-rooms-stair.png';
 import moxyGalleryCorridor from '../assets/work/moxy-hotel-williamsburg/gallery-corridor.jpg';
 import moxyPublicRoomsWide from '../assets/work/moxy-hotel-williamsburg/public-rooms-wide.jpg';
+import moxyCorridorArchedNiche from '../assets/work/moxy-hotel-williamsburg/corridor-arched-niche.jpg';
+import moxyStairSoffit from '../assets/work/moxy-hotel-williamsburg/stair-soffit.jpg';
+import moxySculptedScreen from '../assets/work/moxy-hotel-williamsburg/sculpted-screen.jpg';
+import moxyLobbyColumns from '../assets/work/moxy-hotel-williamsburg/lobby-columns.jpg';
+import moxyLobbyColumnsWide from '../assets/work/moxy-hotel-williamsburg/lobby-columns-wide.jpg';
+import moxyLitNiche from '../assets/work/moxy-hotel-williamsburg/lit-niche.jpg';
+import moxyBarAlcove from '../assets/work/moxy-hotel-williamsburg/bar-alcove.jpg';
+import moxyArchedDoors from '../assets/work/moxy-hotel-williamsburg/arched-doors.jpg';
+import moxyFlutedHostStand from '../assets/work/moxy-hotel-williamsburg/fluted-host-stand.jpg';
+import moxyFlutedHostStandSide from '../assets/work/moxy-hotel-williamsburg/fluted-host-stand-side.jpg';
 import maximesImg from '../assets/work/maximes.jpg';
 import maximesCustomColor from '../assets/work/maximes/custom-color.jpg';
 import maximesCorridorCameraCorner from '../assets/work/maximes/corridor-camera-corner.jpg';
@@ -111,6 +121,46 @@ export const jobs: Job[] = [
       {
         img: moxyPublicRoomsWide,
         alt: 'Moxy Hotel Williamsburg — wide view of the curved plaster soffit above the dining room',
+      },
+      {
+        img: moxyCorridorArchedNiche,
+        alt: 'Moxy Hotel Williamsburg — microcement corridor with an arched niche, framed art and timber banquette',
+      },
+      {
+        img: moxyStairSoffit,
+        alt: 'Moxy Hotel Williamsburg — curved microcement stair soffit seen from below',
+      },
+      {
+        img: moxySculptedScreen,
+        alt: 'Moxy Hotel Williamsburg — sculpted plaster screen in an oak frame, among palms',
+      },
+      {
+        img: moxyLobbyColumns,
+        alt: 'Moxy Hotel Williamsburg — microcement columns with brass tube lights in the lobby bar',
+      },
+      {
+        img: moxyLobbyColumnsWide,
+        alt: 'Moxy Hotel Williamsburg — row of microcement columns through the lobby',
+      },
+      {
+        img: moxyLitNiche,
+        alt: 'Moxy Hotel Williamsburg — trowelled panel between backlit fluted columns',
+      },
+      {
+        img: moxyBarAlcove,
+        alt: 'Moxy Hotel Williamsburg — curved microcement alcove above a service counter',
+      },
+      {
+        img: moxyArchedDoors,
+        alt: 'Moxy Hotel Williamsburg — microcement wall around arched oak doors and windows',
+      },
+      {
+        img: moxyFlutedHostStand,
+        alt: 'Moxy Hotel Williamsburg — fluted plaster host stand in front of the sculpted screen',
+      },
+      {
+        img: moxyFlutedHostStandSide,
+        alt: 'Moxy Hotel Williamsburg — fluted plaster host stand, side view',
       },
     ],
   },
