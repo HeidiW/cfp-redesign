@@ -44,6 +44,10 @@ import laightStMediaWallWide from '../assets/work/laight-st-residence/bedroom-me
 import laightStMediaWallDetail from '../assets/work/laight-st-residence/bedroom-media-wall-detail.jpg';
 import laightStCorridorArchway from '../assets/work/laight-st-residence/corridor-archway.jpg';
 import laightStCorridorDoors from '../assets/work/laight-st-residence/corridor-doors.jpg';
+import laightStBedroomWide from '../assets/work/laight-st-residence/bedroom-wide.jpg';
+import laightStCorridorCoves from '../assets/work/laight-st-residence/corridor-coves.jpg';
+import laightStCorridorCovesWorks from '../assets/work/laight-st-residence/corridor-coves-during-works.jpg';
+import laightStWallVideoPoster from '../assets/work/laight-st-residence/marmorino-wall-video-poster.jpg';
 import carverImg from '../assets/work/carver-steak/dining-room-walls.jpg';
 import carverGoldPlasterWall from '../assets/work/carver-steak/gold-plaster-wall.jpg';
 import carverEntryGlassDoors from '../assets/work/carver-steak/entry-glass-doors.jpg';
@@ -85,6 +89,8 @@ export interface Photo {
   /** Caption lines; leave both out for a photo shown without a caption. */
   room?: string;
   materials?: string;
+  /** MP4 under public/ played in place of the still; `img` becomes its poster. */
+  video?: string;
 }
 
 export interface Job {
@@ -311,6 +317,7 @@ export const jobs: Job[] = [
     year: '2025',
     location: 'Tribeca',
     category: 'Residences',
+    intro: 'Marmorino and wax finish. Coves run in place for smooth transition.',
     seoDescription:
       'Hand-trowelled lime plaster through a residence on Laight Street, bedroom, media wall and vaulted corridor by Conor Foy Plaster.',
     photos: [
@@ -337,6 +344,23 @@ export const jobs: Job[] = [
       {
         img: laightStCorridorDoors,
         alt: 'Laight St Residence — plaster corridor leading towards the bedroom suite',
+      },
+      {
+        img: laightStBedroomWide,
+        alt: 'Laight St Residence — bedroom in marmorino under plastered ceiling beams, with arched windows beyond',
+      },
+      {
+        img: laightStCorridorCoves,
+        alt: 'Laight St Residence — corridor in marmorino and wax with coves run in place into the ceiling',
+      },
+      {
+        img: laightStCorridorCovesWorks,
+        alt: 'Laight St Residence — the corridor coves run in place during works, before the finish coat',
+      },
+      {
+        img: laightStWallVideoPoster,
+        video: '/video/laight-st-marmorino-wall.mp4',
+        alt: 'Laight St Residence — video of the marmorino and wax wall finish',
       },
     ],
   },
