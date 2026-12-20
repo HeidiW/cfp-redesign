@@ -32,6 +32,7 @@ import framedPanelImg from '../assets/strip/framed-plaster-panel.jpg';
 import surfMuralImg from '../assets/strip/surf-mural.jpg';
 import roseBathroomImg from '../assets/strip/rose-bathroom.jpg';
 import intonacoCorridorImg from '../assets/strip/intonaco-corridor.jpg';
+import intonacoDetailImg from '../assets/strip/intonaco-detail.jpg';
 import novacolorLogo from '../assets/brands/novacolor-logo.webp';
 
 interface StripSlot {
@@ -65,6 +66,10 @@ const plateSlots: StripSlot[] = [
 // Second series of finished walls, shown in the strip in place of the
 // "In the shop, on the wall" set above (kept for when it comes back).
 const wallSlots: StripSlot[] = [
+  { label: 'Intonaco and grassello', img: intonacoCorridorImg,
+    alt: 'Corridor wall in intonaco and grassello catching light along its length, under a smooth plaster ceiling' },
+  { label: 'Intonaco and grassello', img: intonacoDetailImg,
+    alt: 'Close view of an intonaco and grassello wall, its fine dark flecks catching the light' },
   { label: 'Marmorino', img: framedPanelImg,
     alt: 'Pale polished plaster panels framed in black-stained timber, above a leather banquette' },
   { label: 'Gold walls', img: goldVenetianImg,
@@ -81,8 +86,6 @@ const wallSlots: StripSlot[] = [
     alt: 'Red faux-marble cornice beneath an antiqued mirror ceiling, above a patterned wall fabric' },
   { label: 'Murals', img: surfMuralImg, position: '55% center',
     alt: 'Sunset surf mural behind timber slats, above a tufted banquette in a restaurant' },
-  { label: 'Intonaco and grassello', img: intonacoCorridorImg,
-    alt: 'Corridor wall in intonaco and grassello catching light along its length, under a smooth plaster ceiling' },
 ];
 
 // Which series the strip shows. Swap in shopStrip to bring the old set back.
@@ -115,9 +118,11 @@ const plateSlotsView = await Promise.all(
     }),
 );
 
-const stripCols = plateSlotsView.length;
-const stripColsMd = stripCols <= 4 ? stripCols : Math.ceil(stripCols / 2);
-const stripColsSm = Math.min(stripCols, 2);
+// More than eight photos wrap into two even rows rather than one thin one.
+const stripCount = plateSlotsView.length;
+const stripCols = stripCount > 8 ? Math.ceil(stripCount / 2) : stripCount;
+const stripColsMd = stripCount <= 4 ? stripCount : Math.ceil(stripCount / 2);
+const stripColsSm = Math.min(stripCount, 2);
 
 const smallProjects = [
   { name: "Friedmans", slug: 'friedmans', meta: 'Gold leaf · 2024', img: friedmansImg,
