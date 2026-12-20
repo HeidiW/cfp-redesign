@@ -1,4 +1,5 @@
 ---
+import { getImage } from 'astro:assets';
 import Plate from './Plate.astro';
 import type { Photo } from '../data/jobs';
 
@@ -7,16 +8,39 @@ interface Props {
 }
 
 const { photos } = Astro.props;
+
+// A video tile shows its still as the poster until it plays.
+const posters = await Promise.all(
+  photos.map((photo) =>
+    photo.video
+      ? getImage({ src: photo.img, width: Math.min(760, photo.img.width), format: 'webp', quality: 70 })
+      : null,
+  ),
+);
 ---
 <div class="job__photos">
-  {photos.map((photo) => (
+  {photos.map((photo, i) => (
     <figure class="job__photo">
-      <Plate
-        src={photo.img}
-        alt={photo.alt}
-        height={380}
-        sizes="(max-width: 720px) calc(100vw - 40px), (max-width: 1080px) calc(50vw - 40px), 380px"
-      />
+      {photo.video ? (
+        <video
+          class="plate job__video"
+          src={photo.video}
+          poster={posters[i]!.src}
+          aria-label={photo.alt}
+          controls
+          muted
+          loop
+          playsinline
+          preload="none"
+        />
+      ) : (
+        <Plate
+          src={photo.img}
+          alt={photo.alt}
+          height={380}
+          sizes="(max-width: 720px) calc(100vw - 40px), (max-width: 1080px) calc(50vw - 40px), 380px"
+        />
+      )}
       {(photo.room || photo.materials) && (
         <figcaption class="job__cap">
           {photo.room && <div class="job__cap-room">{photo.room}</div>}
@@ -32,6 +56,12 @@ const { photos } = Astro.props;
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 40px 32px;
+  }
+  .job__video {
+    display: block;
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
   }
   .job__cap {
     margin-top: 14px;
