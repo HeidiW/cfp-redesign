@@ -191,8 +191,8 @@ export const jobs: Job[] = [
         alt: 'Moxy Hotel Williamsburg — row of microcement columns through the lobby',
       },
       {
-        img: moxyLitNiche,
-        alt: 'Moxy Hotel Williamsburg — trowelled panel between backlit fluted columns',
+        img: moxyReliefPanelsOverBar,
+        alt: 'Moxy Hotel Williamsburg — relief-carved plaster panels with round lights above the bar mirror',
       },
       {
         img: moxyBarAlcove,
@@ -239,8 +239,8 @@ export const jobs: Job[] = [
         alt: 'Moxy Hotel Williamsburg — metallic silver plaster beside an elevator door, close up',
       },
       {
-        img: moxyReliefPanelsOverBar,
-        alt: 'Moxy Hotel Williamsburg — relief-carved plaster panels with round lights above the bar mirror',
+        img: moxyLitNiche,
+        alt: 'Moxy Hotel Williamsburg — trowelled panel between backlit fluted columns',
       },
     ],
   },
