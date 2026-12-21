@@ -81,6 +81,16 @@ import danielVideoArchesPoster from '../assets/work/daniel/video-arches-poster.j
 import danielVideoEntrancePoster from '../assets/work/daniel/video-entrance-poster.jpg';
 import danielColumnArch from '../assets/work/daniel/column-arch.jpg';
 import danielArchDetail from '../assets/work/daniel/arch-detail.jpg';
+import lamiDiningRoomArches from '../assets/work/lami-pierre/dining-room-arches.jpg';
+import lamiArchedShelfWall from '../assets/work/lami-pierre/arched-shelf-wall.jpg';
+import lamiSoffitOverCounter from '../assets/work/lami-pierre/soffit-over-counter.jpg';
+import lamiCorridorToArches from '../assets/work/lami-pierre/corridor-to-arches.jpg';
+import lamiArchVault from '../assets/work/lami-pierre/arch-vault.jpg';
+import lamiArchSconce from '../assets/work/lami-pierre/arch-sconce.jpg';
+import lamiArchEdgeDetail from '../assets/work/lami-pierre/arch-edge-detail.jpg';
+import lamiColumnTexture from '../assets/work/lami-pierre/column-texture.jpg';
+import lamiEntranceColumn from '../assets/work/lami-pierre/entrance-column.jpg';
+import lamiDuringWorksBooth from '../assets/work/lami-pierre/during-works-booth.jpg';
 
 import forgioneDiningBooth from '../assets/work/forgione/dining-room-booth.jpg';
 import forgioneDiningDoorway from '../assets/work/forgione/dining-room-doorway.jpg';
@@ -600,6 +610,58 @@ export const jobs: Job[] = [
       {
         img: danielArchDetail,
         alt: 'Daniel — close view of a polished marmorino arch meeting the ceiling cornice',
+      },
+    ],
+  },
+  {
+    slug: 'lami-pierre',
+    name: "L'Ami Pierre",
+    year: '2022',
+    location: 'West 51st Street',
+    category: 'Restaurants',
+    seoDescription:
+      "Polished KS and Grassello Fino with cera wax on the arched booths, columns and walls of L'Ami Pierre, 149 West 51st Street, by Conor Foy Plaster.",
+    intro: 'Polished KS and Grassello Fino with cera wax.',
+    photos: [
+      {
+        img: lamiDiningRoomArches,
+        alt: "L'Ami Pierre — café seating beneath lit plaster arches over the banquettes, by the 51st Street window",
+      },
+      {
+        img: lamiArchedShelfWall,
+        alt: "L'Ami Pierre — polished plaster wall curving into an arched shelf niche, looking to the bakery counter",
+      },
+      {
+        img: lamiSoffitOverCounter,
+        alt: "L'Ami Pierre — speckled polished plaster soffit above the fluted wood and drinks display",
+      },
+      {
+        img: lamiCorridorToArches,
+        alt: "L'Ami Pierre — plaster soffit and arched shelf niches running down to the lit booths",
+      },
+      {
+        img: lamiArchVault,
+        alt: "L'Ami Pierre — light catching the waxed plaster inside a booth arch",
+      },
+      {
+        img: lamiArchSconce,
+        alt: "L'Ami Pierre — waxed plaster arch and wall beside a brass sconce over the banquette",
+      },
+      {
+        img: lamiArchEdgeDetail,
+        alt: "L'Ami Pierre — close view of the speckled polished plaster at the edge of an arch",
+      },
+      {
+        img: lamiColumnTexture,
+        alt: "L'Ami Pierre — close view of the polished plaster column beside the shelves",
+      },
+      {
+        img: lamiEntranceColumn,
+        alt: "L'Ami Pierre — polished plaster column by the entrance, next to the fluted wood wall",
+      },
+      {
+        img: lamiDuringWorksBooth,
+        alt: "L'Ami Pierre — plaster going on in a booth alcove above the plywood seat base during works",
       },
     ],
   },
