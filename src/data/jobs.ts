@@ -13,6 +13,14 @@ import moxyBarAlcove from '../assets/work/moxy-hotel-williamsburg/bar-alcove.jpg
 import moxyArchedDoors from '../assets/work/moxy-hotel-williamsburg/arched-doors.jpg';
 import moxyFlutedHostStand from '../assets/work/moxy-hotel-williamsburg/fluted-host-stand.jpg';
 import moxyFlutedHostStandSide from '../assets/work/moxy-hotel-williamsburg/fluted-host-stand-side.jpg';
+import moxyRooftopLoungeCorner from '../assets/work/moxy-hotel-williamsburg/rooftop-lounge-corner.jpg';
+import moxyRooftopColumnBanquette from '../assets/work/moxy-hotel-williamsburg/rooftop-column-banquette.jpg';
+import moxyRooftopBar from '../assets/work/moxy-hotel-williamsburg/rooftop-bar.jpg';
+import moxyRooftopColumn from '../assets/work/moxy-hotel-williamsburg/rooftop-column.jpg';
+import moxyRooftopColumnDetail from '../assets/work/moxy-hotel-williamsburg/rooftop-column-detail.jpg';
+import moxyElevatorVestibule from '../assets/work/moxy-hotel-williamsburg/elevator-vestibule.jpg';
+import moxyElevatorVestibuleDetail from '../assets/work/moxy-hotel-williamsburg/elevator-vestibule-detail.jpg';
+import moxyReliefPanelsOverBar from '../assets/work/moxy-hotel-williamsburg/relief-panels-over-bar.jpg';
 import maximesImg from '../assets/work/maximes.jpg';
 import maximesCustomColor from '../assets/work/maximes/custom-color.jpg';
 import maximesCorridorCameraCorner from '../assets/work/maximes/corridor-camera-corner.jpg';
@@ -201,6 +209,38 @@ export const jobs: Job[] = [
       {
         img: moxyFlutedHostStandSide,
         alt: 'Moxy Hotel Williamsburg — fluted plaster host stand, side view',
+      },
+      {
+        img: moxyRooftopLoungeCorner,
+        alt: 'Moxy Hotel Williamsburg — terracotta plaster column in the rooftop lounge, with the Manhattan skyline beyond',
+      },
+      {
+        img: moxyRooftopColumnBanquette,
+        alt: 'Moxy Hotel Williamsburg — terracotta plaster column and walls behind a curved rooftop banquette',
+      },
+      {
+        img: moxyRooftopBar,
+        alt: 'Moxy Hotel Williamsburg — terracotta plaster walls and soffit around the rooftop bar',
+      },
+      {
+        img: moxyRooftopColumn,
+        alt: 'Moxy Hotel Williamsburg — trowelled terracotta plaster on a rooftop column',
+      },
+      {
+        img: moxyRooftopColumnDetail,
+        alt: 'Moxy Hotel Williamsburg — close-up of the trowelled terracotta plaster finish',
+      },
+      {
+        img: moxyElevatorVestibule,
+        alt: 'Moxy Hotel Williamsburg — metallic silver plaster in the elevator vestibule',
+      },
+      {
+        img: moxyElevatorVestibuleDetail,
+        alt: 'Moxy Hotel Williamsburg — metallic silver plaster beside an elevator door, close up',
+      },
+      {
+        img: moxyReliefPanelsOverBar,
+        alt: 'Moxy Hotel Williamsburg — relief-carved plaster panels with round lights above the bar mirror',
       },
     ],
   },
