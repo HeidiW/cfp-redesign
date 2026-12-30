@@ -73,6 +73,10 @@ import horatioBathVanity from '../assets/work/horatio-st-apartment/primary-bath-
 import horatioPinkBath from '../assets/work/horatio-st-apartment/pink-bath.jpg';
 import horatioPinkBathWorks from '../assets/work/horatio-st-apartment/pink-bath-during-works.jpg';
 import horatioTileMeshPrep from '../assets/work/horatio-st-apartment/tile-mesh-prep.jpg';
+import horatioBedroomFurnished from '../assets/work/horatio-st-apartment/bedroom-furnished.jpg';
+import horatioPinkChestCeiling from '../assets/work/horatio-st-apartment/pink-chest-ceiling.jpg';
+import horatioPinkChestOrchid from '../assets/work/horatio-st-apartment/pink-chest-orchid.jpg';
+import horatioOrchidWallDetail from '../assets/work/horatio-st-apartment/orchid-wall-detail.jpg';
 import nobuEntranceSoffitExit from '../assets/work/nobu-57th-street/entrance-soffit-exit.jpg';
 import nobuEntranceSoffit from '../assets/work/nobu-57th-street/entrance-soffit.jpg';
 import pier17LobbyRestroomWall from '../assets/work/pier-17/lobby-restroom-wall.jpg';
@@ -487,6 +491,22 @@ export const jobs: Job[] = [
       {
         img: horatioBedroom2,
         alt: 'Horatio St. Apartment — primary bedroom with lime-plaster walls and skyline view',
+      },
+      {
+        img: horatioBedroomFurnished,
+        alt: 'Horatio St. Apartment — furnished bedroom with warm lime-plaster walls and ceiling, and city views',
+      },
+      {
+        img: horatioPinkChestCeiling,
+        alt: 'Horatio St. Apartment — plaster ceiling and walls in warm earth tones above a pink lacquered chest',
+      },
+      {
+        img: horatioPinkChestOrchid,
+        alt: 'Horatio St. Apartment — mottled earth-toned plaster wall behind a pink lacquered chest and orchid',
+      },
+      {
+        img: horatioOrchidWallDetail,
+        alt: 'Horatio St. Apartment — detail of the trowelled plaster wall beside an orchid',
       },
       {
         img: horatioKitchenRange,
