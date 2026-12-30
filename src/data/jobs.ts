@@ -108,6 +108,12 @@ import forgioneBackDiningWall from '../assets/work/forgione/back-dining-room-wal
 import forgioneBackDiningSconces from '../assets/work/forgione/back-dining-room-sconces.jpg';
 import forgionePlasterDetail from '../assets/work/forgione/plaster-patina-detail.jpg';
 
+import murrayVanity from '../assets/work/37-murray-street/vanity.jpg';
+import murrayVanityWide from '../assets/work/37-murray-street/vanity-wide.jpg';
+import murrayBasinWall from '../assets/work/37-murray-street/basin-wall.jpg';
+import murrayDoor from '../assets/work/37-murray-street/door.jpg';
+import murrayDoorCeiling from '../assets/work/37-murray-street/door-ceiling.jpg';
+
 import stRegisStairEnclosureWide from '../assets/work/st-regis-residences-rye/stair-enclosure-wide.jpg';
 import stRegisStairEnclosureDetail from '../assets/work/st-regis-residences-rye/stair-enclosure-detail.jpg';
 import stRegisStairTreadDetail from '../assets/work/st-regis-residences-rye/stair-tread-detail.jpg';
@@ -136,7 +142,8 @@ export interface Job {
   href?: string;
   /** Hidden from the /work listing grid, but still gets its own detail page. */
   hidden?: boolean;
-  year: string;
+  /** Left off the page when not set. */
+  year?: string;
   location: string;
   category?: string;
   /** One-sentence, unique summary used as the detail page's meta description. */
@@ -519,6 +526,36 @@ export const jobs: Job[] = [
       {
         img: horatioTileMeshPrep,
         alt: 'Horatio St. Apartment — mesh laid over the existing tile, ready for plaster',
+      },
+    ],
+  },
+  {
+    slug: '37-murray-street-powder-room',
+    name: '37 Murray Street, Powder Room',
+    location: 'Tribeca',
+    intro: 'Marmorino, satin wax finish.',
+    seoDescription:
+      'Marmorino with a satin wax finish on the walls and ceiling of a Tribeca powder room at 37 Murray Street, by Conor Foy Plaster.',
+    photos: [
+      {
+        img: murrayVanity,
+        alt: '37 Murray Street — powder room in satin-waxed marmorino with a veined marble basin',
+      },
+      {
+        img: murrayVanityWide,
+        alt: '37 Murray Street — marmorino walls and ceiling around a curved black-framed mirror',
+      },
+      {
+        img: murrayBasinWall,
+        alt: '37 Murray Street — satin-waxed marmorino wall beside the marble basin and checkered tile floor',
+      },
+      {
+        img: murrayDoor,
+        alt: '37 Murray Street — marmorino walls with a burl wood cabinet and checkered tile floor',
+      },
+      {
+        img: murrayDoorCeiling,
+        alt: '37 Murray Street — looking up from the door to the marmorino ceiling',
       },
     ],
   },
