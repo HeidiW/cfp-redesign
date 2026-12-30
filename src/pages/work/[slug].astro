@@ -25,7 +25,7 @@ const { job } = Astro.props;
     <Eyebrow track={0.2} mb={24}>{job.category ?? 'Portfolio'}</Eyebrow>
     <h1 class="project-hero__title">{job.name}</h1>
     <div class="project-hero__meta text-muted tnum">
-      {[job.location, job.year].filter(Boolean).join(' · ')}
+      {job.location} · {job.year}
       {job.href && (
         <>
           {' · '}

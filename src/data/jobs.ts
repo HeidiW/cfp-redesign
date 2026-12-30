@@ -142,8 +142,7 @@ export interface Job {
   href?: string;
   /** Hidden from the /work listing grid, but still gets its own detail page. */
   hidden?: boolean;
-  /** Left off the page when not set. */
-  year?: string;
+  year: string;
   location: string;
   category?: string;
   /** One-sentence, unique summary used as the detail page's meta description. */
@@ -532,7 +531,9 @@ export const jobs: Job[] = [
   {
     slug: '37-murray-street-powder-room',
     name: '37 Murray Street, Powder Room',
+    year: '2026',
     location: 'Tribeca',
+    category: 'Residences',
     intro: 'Marmorino, satin wax finish.',
     seoDescription:
       'Marmorino with a satin wax finish on the walls and ceiling of a Tribeca powder room at 37 Murray Street, by Conor Foy Plaster.',
