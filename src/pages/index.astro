@@ -297,23 +297,28 @@ const jobsoxoRows = [
         <div class="tag-row">
           <span class="tag tag-outline">Microcement</span>
         </div>
+        <a class="feature__more" href="/work/moxy-hotel/" aria-label="See the work: Moxy Hotel">See the work →</a>
       </div>
-      <Plate
-        src={moxyImg}
-        alt="Moxy Hotel Williamsburg — plaster columns and curved soffit"
-        height={520}
-        sizes="(max-width: 1080px) calc(100vw - 40px), 1000px"
-      />
+      <a class="feature__link" href="/work/moxy-hotel/">
+        <Plate
+          src={moxyImg}
+          alt="Moxy Hotel Williamsburg — plaster columns and curved soffit"
+          height={520}
+          sizes="(max-width: 1080px) calc(100vw - 40px), 1000px"
+        />
+      </a>
     </article>
 
     <article class="feature feature--image-first">
-      <Plate
-        src={maximesImg}
-        alt="Maxime's — restored Art Nouveau dining room with gold leaf and plaster"
-        height={560}
-        position="center"
-        sizes="(max-width: 1080px) calc(100vw - 40px), 1000px"
-      />
+      <a class="feature__link" href="/work/maximes/">
+        <Plate
+          src={maximesImg}
+          alt="Maxime's — restored Art Nouveau dining room with gold leaf and plaster"
+          height={560}
+          position="center"
+          sizes="(max-width: 1080px) calc(100vw - 40px), 1000px"
+        />
+      </a>
       <div class="feature__text">
         <div class="feature__meta text-muted tnum">02 — 2025</div>
         <h3 class="feature__title">Maxime's</h3>
@@ -328,6 +333,7 @@ const jobsoxoRows = [
           <span class="tag tag-outline">Faux marble</span>
           <span class="tag tag-outline">Private club</span>
         </div>
+        <a class="feature__more" href="/work/maximes/" aria-label="See the work: Maxime's">See the work →</a>
       </div>
     </article>
 
@@ -343,8 +349,9 @@ const jobsoxoRows = [
           <span class="tag tag-outline">Polished plaster</span>
           <span class="tag tag-outline">Restaurant</span>
         </div>
+        <a class="feature__more" href="/work/lami-pierre/" aria-label="See the work: L'Ami Pierre">See the work →</a>
       </div>
-      <div class="feature__pair">
+      <a class="feature__link feature__pair" href="/work/lami-pierre/">
         <Plate
           src={lamiArchImg}
           alt="L'Ami Pierre — light catching the waxed plaster inside a booth arch"
@@ -358,7 +365,7 @@ const jobsoxoRows = [
           height={520}
           sizes="(max-width: 1080px) calc(50vw - 30px), 490px"
         />
-      </div>
+      </a>
     </article>
 
     <div class="worklist__grid">
@@ -812,6 +819,19 @@ const jobsoxoRows = [
   }
   .feature__text {
     padding-top: 6px;
+  }
+  .feature__link {
+    display: block;
+    min-width: 0;
+    color: inherit;
+  }
+  .feature__more {
+    display: inline-block;
+    margin-top: 18px;
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    text-decoration: none;
   }
   .feature__pair {
     display: grid;
