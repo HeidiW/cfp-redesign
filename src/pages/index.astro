@@ -16,6 +16,8 @@ import friedmansImg from '../assets/work/friedmans/pdr-mirror-wall.jpg';
 import cpwImg from '../assets/work/apartment-central-park-west/bedroom-card.jpg';
 import laightStImg from '../assets/work/laight-st-residence/ceiling-beams.jpg';
 import carverImg from '../assets/work/carver-steak/dining-room-walls.jpg';
+import lamiArchImg from '../assets/work/lami-pierre/arch-vault.jpg';
+import lamiColumnImg from '../assets/work/lami-pierre/column-texture.jpg';
 
 import samplePanelImg from '../assets/strip/sample-panel.jpg';
 import gildingImg from '../assets/strip/gilding.jpg';
@@ -326,6 +328,36 @@ const jobsoxoRows = [
           <span class="tag tag-outline">Faux marble</span>
           <span class="tag tag-outline">Private club</span>
         </div>
+      </div>
+    </article>
+
+    <article class="feature feature--text-first">
+      <div class="feature__text">
+        <div class="feature__meta text-muted tnum">03 — 2022</div>
+        <h3 class="feature__title">L'Ami Pierre</h3>
+        <p class="feature__body text-muted">
+          Polished KS and Grassello Fino with cera wax on the arched booths,
+          columns and walls.
+        </p>
+        <div class="tag-row">
+          <span class="tag tag-outline">Polished plaster</span>
+          <span class="tag tag-outline">Restaurant</span>
+        </div>
+      </div>
+      <div class="feature__pair">
+        <Plate
+          src={lamiArchImg}
+          alt="L'Ami Pierre — light catching the waxed plaster inside a booth arch"
+          height={520}
+          position="center top"
+          sizes="(max-width: 1080px) calc(50vw - 30px), 490px"
+        />
+        <Plate
+          src={lamiColumnImg}
+          alt="L'Ami Pierre — close view of the polished plaster column beside the shelves"
+          height={520}
+          sizes="(max-width: 1080px) calc(50vw - 30px), 490px"
+        />
       </div>
     </article>
 
@@ -780,6 +812,20 @@ const jobsoxoRows = [
   }
   .feature__text {
     padding-top: 6px;
+  }
+  .feature__pair {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    min-width: 0;
+  }
+  @media (max-width: 720px) {
+    .feature__pair {
+      gap: 12px;
+    }
+    .feature__pair :global(.plate__img) {
+      height: 260px;
+    }
   }
   .feature__meta {
     font-size: 11px;
