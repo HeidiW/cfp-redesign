@@ -718,8 +718,8 @@ export const jobs: Job[] = [
     location: 'West 51st Street',
     category: 'Restaurants',
     seoDescription:
-      "Polished KS and Grassello Fino with cera wax on the arched booths, columns and walls of L'Ami Pierre, 149 West 51st Street, by Conor Foy Plaster.",
-    intro: 'Polished KS and Grassello Fino with cera wax.',
+      "Teodorico and Grassello Fino with cera wax on the arched booths, columns and walls of L'Ami Pierre, 149 West 51st Street, by Conor Foy Plaster.",
+    intro: 'Teodorico and Grassello Fino with cera wax.',
     photos: [
       {
         img: lamiDiningRoomArches,
